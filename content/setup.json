@@ -1,0 +1,89 @@
+{
+  "keyword": "SETUP",
+  "reel_id": "2026-12-10-0900-claude-setup-part2",
+  "date": "2026-12-10",
+  "title": "Part 2: Claude se reels banane ka setup, 5 steps",
+  "subtitle": "Claude desktop app + ek folder + ek line. Bas itna.",
+  "tags": [
+    "claude",
+    "video editing",
+    "setup"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "5 steps",
+      "items": [
+        {
+          "title": "Claude desktop app",
+          "text": "Browser nahi, desktop app: claude.ai/download. Claude Code (folder mein kaam karne wala mode) ke liye paid plan chahiye."
+        },
+        {
+          "title": "Ek folder banao",
+          "text": "Naam rakho *AI Video Editor*, aur Claude mein yahi folder kholo."
+        },
+        {
+          "title": "Tools install karwao",
+          "text": "Neeche wala prompt 1 do. Claude FFmpeg, Whisper aur HyperFrames install karke test karega."
+        },
+        {
+          "title": "Ek line likho",
+          "text": "Prompt 2: topic batao, Claude script, voiceover, animation aur render khud karega."
+        },
+        {
+          "title": "Fix bolo",
+          "text": "Kuch galat lage toh normal bhasha mein bolo: \"hook chhota karo\", \"font bada karo\"."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "1. Tools install",
+          "text": "Is folder mein video editing setup karo: FFmpeg, Whisper aur HyperFrames install karo. Har tool ka chhota test chalao aur batao sab theek hai ya nahi. Kuch install karne se pehle mujhse poochh lena."
+        },
+        {
+          "title": "2. Pehli reel",
+          "text": "60 second ki vertical reel banao (1080x1920), topic: free AI tools. Hinglish script likho, voiceover banao, captions aur simple animation daalo, aur MP4 render karo."
+        },
+        {
+          "title": "3. Fix",
+          "text": "Hook chhota karo (3 second se kam), captions thode bade karo, aur end mein \"Follow karo\" ka CTA daalo."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Tools jo chahiye",
+      "items": [
+        {
+          "name": "Claude desktop app",
+          "what": "Claude Code ke saath folder mein kaam karta hai",
+          "url": "https://claude.ai/download",
+          "price": "Paid plan (Claude Code ke liye)"
+        },
+        {
+          "name": "FFmpeg",
+          "what": "Cut, merge, music, render",
+          "url": "https://ffmpeg.org/download.html",
+          "price": "Free · open source"
+        },
+        {
+          "name": "Whisper",
+          "what": "Word-by-word captions",
+          "url": "https://github.com/openai/whisper",
+          "price": "Free · open source"
+        },
+        {
+          "name": "HyperFrames",
+          "what": "HTML se MP4 motion graphics",
+          "url": "https://hyperframes.heygen.com",
+          "price": "Free · open source"
+        }
+      ]
+    }
+  ],
+  "slug": "setup"
+}

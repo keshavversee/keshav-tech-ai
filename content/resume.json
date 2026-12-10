@@ -1,0 +1,59 @@
+{
+  "keyword": "RESUME",
+  "reel_id": "2026-12-09-2100-resume-ats",
+  "date": "2026-12-09",
+  "title": "Resume ATS-friendly banao: 3 AI prompts",
+  "subtitle": "Resume reject hone ki badi wajah: ATS software use padh hi nahi pata. In 3 prompts se fix karo.",
+  "tags": [
+    "resume",
+    "jobs",
+    "prompts"
+  ],
+  "sections": [
+    {
+      "type": "prompts",
+      "title": "3 prompts",
+      "items": [
+        {
+          "title": "1. JD se keywords",
+          "text": "Ye job description padho aur top 15 keywords/skills nikalo jo ATS dhundhega. Table mein do: keyword, kitna important (high/medium/low), mere resume mein hai ya nahi.\n\nJOB DESCRIPTION:\n[YAHAN JD PASTE KARO]\n\nMERA RESUME:\n[YAHAN RESUME PASTE KARO]"
+        },
+        {
+          "title": "2. Bullet points with numbers",
+          "text": "Mere resume ke har experience/project point ko dobara likho: action word se shuru karo (Built, Led, Improved...), result numbers mein do (%, ₹, time), aur upar wale keywords naturally use karo. Jo number mujhe pata nahi, wahan [X] likh do, main bhar dunga. Jhooth mat jodna."
+        },
+        {
+          "title": "3. Format check",
+          "text": "Mere resume ko ATS ke hisaab se check karo: simple font, koi table/column/photo/graphic nahi, standard headings (Summary, Experience, Education, Skills), file .docx ya simple PDF. Jo galat hai uski list do aur fix batao."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "ATS checklist",
+      "items": [
+        {
+          "title": "Simple fonts",
+          "text": "Arial, Calibri, Times. Size 10-12."
+        },
+        {
+          "title": "No tables, no photos",
+          "text": "Columns aur icons ATS ko confuse karte hain."
+        },
+        {
+          "title": "Standard headings",
+          "text": "Summary, Experience, Education, Skills, Projects."
+        },
+        {
+          "title": "Har job ke liye keywords update",
+          "text": "Ek hi resume sab jagah mat bhejo."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "AI se *jhoothe* skills ya numbers mat likhwao. Interview mein wahi poocha jayega."
+    }
+  ],
+  "slug": "resume"
+}

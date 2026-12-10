@@ -1,0 +1,81 @@
+{
+  "keyword": "EDITOR",
+  "slug": "editor",
+  "reel_id": "2026-12-09-0900-claude-video-editor",
+  "date": "2026-12-09",
+  "title": "Claude ko free video editor banao",
+  "subtitle": "4 free, open-source tools + Claude = aapka apna AI video editor. ₹0 kharcha.",
+  "tags": [
+    "video editing",
+    "free tools",
+    "claude"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "4 free tools",
+      "items": [
+        {
+          "name": "yt-dlp",
+          "what": "Koi bhi video (reference reels, YouTube) download karo",
+          "url": "https://github.com/yt-dlp/yt-dlp",
+          "price": "Free · open source"
+        },
+        {
+          "name": "Whisper",
+          "what": "Awaaz se word-by-word captions aur timing",
+          "url": "https://github.com/openai/whisper",
+          "price": "Free · open source"
+        },
+        {
+          "name": "FFmpeg",
+          "what": "Cut, merge, music add, compress: sab ek command mein",
+          "url": "https://ffmpeg.org/download.html",
+          "price": "Free · open source"
+        },
+        {
+          "name": "HyperFrames",
+          "what": "HTML likho, MP4 nikalo: motion graphics aur captions",
+          "url": "https://hyperframes.heygen.com",
+          "price": "Free · open source"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Poora setup step-by-step chahiye? Part 2 ka resource dekho: keyword *SETUP* (hub pe search karo)."
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "Setup check",
+          "text": "Is folder mein mere liye video editing setup banao: yt-dlp, Whisper, FFmpeg aur HyperFrames install karo, phir har tool ka chhota test chala ke batao sab theek hai ya nahi."
+        },
+        {
+          "title": "Captions",
+          "text": "clip.mp4 ke Hinglish captions banao, word-by-word, bade bold font mein, aur final video 1080x1920 mein export karo."
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "title": "Useful commands",
+      "items": [
+        {
+          "title": "Video download",
+          "text": "yt-dlp \"<video link>\""
+        },
+        {
+          "title": "Video ka 10s se 25s tak cut",
+          "text": "ffmpeg -ss 10 -to 25 -i input.mp4 -c copy cut.mp4"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Sirf woh videos download karo jinka aapko haq hai ya jo reference/seekhne ke liye hain. Doosron ka content re-upload mat karo."
+    }
+  ]
+}

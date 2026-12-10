@@ -1,0 +1,38 @@
+{
+  "site": "https://keshav-tech-ai.vercel.app",
+  "hub": "https://keshav-tech-ai.vercel.app/resources",
+  "keywords": {
+    "EDITOR": {
+      "url": "https://keshav-tech-ai.vercel.app/r/editor",
+      "title": "Claude ko free video editor banao"
+    },
+    "EXCEL": {
+      "url": "https://keshav-tech-ai.vercel.app/r/excel",
+      "title": "Excel formula yaad karna band karo: AI se likhwao"
+    },
+    "FEYNMAN": {
+      "url": "https://keshav-tech-ai.vercel.app/r/feynman",
+      "title": "Koi topic samajh nahi aa raha? Feynman technique + AI"
+    },
+    "LENS": {
+      "url": "https://keshav-tech-ai.vercel.app/r/lens",
+      "title": "Photo se text copy karo, 2 second mein"
+    },
+    "NOTES": {
+      "url": "https://keshav-tech-ai.vercel.app/r/notes",
+      "title": "200 page PDF? AI se notes aur quiz 1 minute mein"
+    },
+    "PROMPT": {
+      "url": "https://keshav-tech-ai.vercel.app/r/prompt",
+      "title": "ChatGPT se 10x better answer: 4-step prompt formula"
+    },
+    "RESUME": {
+      "url": "https://keshav-tech-ai.vercel.app/r/resume",
+      "title": "Resume ATS-friendly banao: 3 AI prompts"
+    },
+    "SETUP": {
+      "url": "https://keshav-tech-ai.vercel.app/r/setup",
+      "title": "Part 2: Claude se reels banane ka setup, 5 steps"
+    }
+  }
+}

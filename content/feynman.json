@@ -1,0 +1,55 @@
+{
+  "keyword": "FEYNMAN",
+  "reel_id": "2026-12-10-2100-feynman-prompt",
+  "date": "2026-12-10",
+  "title": "Koi topic samajh nahi aa raha? Feynman technique + AI",
+  "subtitle": "Ratta mat maaro. Samjho, samjhao, galti pakdo, repeat.",
+  "tags": [
+    "study",
+    "prompts",
+    "learning"
+  ],
+  "sections": [
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "1. Simple explanation",
+          "text": "Mujhe [TOPIC] aise samjhao jaise main 10 saal ka hoon. Simple words, ek real-life example aur ek analogy use karo."
+        },
+        {
+          "title": "2. Ulta test",
+          "text": "Ab main tumhe [TOPIC] samjhata hoon. Meri explanation mein galtiyan aur gaps pakdo, aur jo miss kiya woh batao:\n\n[APNI EXPLANATION LIKHO]"
+        },
+        {
+          "title": "3. Jahan atke",
+          "text": "Mujhe [YE PART] abhi bhi clear nahi hai. Ise doosre tareeke se samjhao, aur mujhse 3 chhote sawaal poochho check karne ke liye."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Feynman loop",
+      "items": [
+        {
+          "title": "Samjho",
+          "text": "Prompt 1 se simple version."
+        },
+        {
+          "title": "Samjhao",
+          "text": "Apne shabdon mein likho ya bolo."
+        },
+        {
+          "title": "Galti pakdo",
+          "text": "Prompt 2: AI gaps dikhayega."
+        },
+        {
+          "title": "Repeat",
+          "text": "Jahan atko, sirf wahi dobara (prompt 3)."
+        }
+      ]
+    }
+  ],
+  "slug": "feynman"
+}

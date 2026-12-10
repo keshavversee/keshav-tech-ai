@@ -1,0 +1,73 @@
+{
+  "keyword": "EXCEL",
+  "reel_id": "2026-12-10-1300-excel-formula-ai",
+  "date": "2026-12-10",
+  "title": "Excel formula yaad karna band karo: AI se likhwao",
+  "subtitle": "AI ko normal bhasha mein 3 cheezein batao: kaunsa column, kya chahiye, answer kahan.",
+  "tags": [
+    "excel",
+    "google sheets",
+    "prompts"
+  ],
+  "sections": [
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "Template",
+          "text": "Excel formula chahiye. Data column [C] mein hai (row 2 se shuru). Mujhe [KYA CHAHIYE]. Answer column [D] mein chahiye. Sirf formula do aur ek line mein samjhao."
+        },
+        {
+          "title": "Example: Pass/Fail",
+          "text": "Column C mein marks hain, row 2 se. 40 se kam ho toh FAIL, warna PASS likhna hai, column D mein. Formula do."
+        },
+        {
+          "title": "Error fix",
+          "text": "Mera formula =VLOOKUP(A2,Sheet2!A:B,2,FALSE) #N/A de raha hai. Kyun aur fix kya hai?"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "title": "Kaam ke formulas",
+      "items": [
+        {
+          "title": "Pass / Fail",
+          "text": "=IF(C2<40,\"FAIL\",\"PASS\")"
+        },
+        {
+          "title": "Condition wala total",
+          "text": "=SUMIF(B:B,\"Delhi\",C:C)"
+        },
+        {
+          "title": "Doosri sheet se value",
+          "text": "=XLOOKUP(A2,Sheet2!A:A,Sheet2!B:B,\"Not found\")"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Use kaise karein",
+      "items": [
+        {
+          "title": "Formula copy",
+          "text": "AI ka diya formula copy karo."
+        },
+        {
+          "title": "Cell D2 mein paste",
+          "text": "Enter dabao."
+        },
+        {
+          "title": "Neeche drag",
+          "text": "Cell ke corner wala chhota square neeche kheencho."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Google Sheets mein bhi same formulas chalte hain. XLOOKUP purane Excel (2016 se pehle) mein nahi hai: wahan AI se VLOOKUP maango."
+    }
+  ],
+  "slug": "excel"
+}

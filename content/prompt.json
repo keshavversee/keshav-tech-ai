@@ -1,0 +1,59 @@
+{
+  "keyword": "PROMPT",
+  "reel_id": "2026-12-09-1300-prompt-formula",
+  "date": "2026-12-09",
+  "title": "ChatGPT se 10x better answer: 4-step prompt formula",
+  "subtitle": "Bekaar answer AI ki nahi, prompt ki galti hai. Role + Task + Context + Format yaad rakho.",
+  "tags": [
+    "prompts",
+    "chatgpt",
+    "claude"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "4-step formula",
+      "items": [
+        {
+          "title": "Role",
+          "text": "AI ko batao woh kaun hai: \"Tum ek HR expert ho\", \"Tum ek fitness coach ho\"."
+        },
+        {
+          "title": "Task",
+          "text": "Kya *exactly* chahiye, ek line mein: \"Mera resume improve karo\"."
+        },
+        {
+          "title": "Context",
+          "text": "Apni details: job, experience, goal, deadline, audience."
+        },
+        {
+          "title": "Format",
+          "text": "Answer kaisa chahiye: table, bullet points, 1 page, 5 options."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste template",
+      "items": [
+        {
+          "title": "Khaali template",
+          "text": "Tum ek [ROLE] ho.\nMera kaam: [TASK].\nContext: [MERI DETAILS: kaun hoon, kis liye, kya constraints hain].\nAnswer [FORMAT] mein do."
+        },
+        {
+          "title": "Example: resume",
+          "text": "Tum ek HR expert ho jo 10 saal se tech hiring kar rahe ho.\nMera resume improve karo.\nContext: Data Analyst job ke liye apply kar raha hoon, fresher hoon, resume ATS-friendly hona chahiye.\nAnswer bullet points mein do, aur final resume 1 page ka ho.\n\n[YAHAN RESUME PASTE KARO]"
+        },
+        {
+          "title": "Example: diet plan",
+          "text": "Tum ek certified nutritionist ho.\nMere liye 7 din ka diet plan banao.\nContext: vegetarian, 70 kg, weight loss goal, budget kam hai, Indian ghar ka khana.\nAnswer table mein do: din, breakfast, lunch, dinner."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Pehla answer pasand na aaye toh naya chat mat kholo: wahi bolo \"isse chhota karo\" ya \"aur examples do\"."
+    }
+  ],
+  "slug": "prompt"
+}

@@ -1,0 +1,61 @@
+{
+  "keyword": "NOTES",
+  "reel_id": "2026-12-10-1830-pdf-notes-quiz",
+  "date": "2026-12-10",
+  "title": "200 page PDF? AI se notes aur quiz 1 minute mein",
+  "subtitle": "PDF upload karo, 2 prompts do, revision ready.",
+  "tags": [
+    "study",
+    "pdf",
+    "prompts"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Kahan upload karein (free plans)",
+      "items": [
+        {
+          "name": "ChatGPT",
+          "what": "PDF attach karo (paperclip icon)",
+          "url": "https://chatgpt.com/",
+          "price": "Free plan, limits ke saath"
+        },
+        {
+          "name": "Claude",
+          "what": "Lambi PDFs ke liye accha",
+          "url": "https://claude.ai/",
+          "price": "Free plan, limits ke saath"
+        },
+        {
+          "name": "Gemini",
+          "what": "Google Drive ki files bhi",
+          "url": "https://gemini.google.com/",
+          "price": "Free plan, limits ke saath"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "1. Notes",
+          "text": "Is PDF ke short notes banao, bullet points mein. Har chapter/topic ki heading do, important definitions aur formulas alag box mein, aur end mein 10 sabse important points."
+        },
+        {
+          "title": "2. Quiz",
+          "text": "Isse 10 MCQ banao (4 options each), mix of easy aur hard. Answers aur ek line ka reason end mein do, questions ke saath nahi."
+        },
+        {
+          "title": "3. Bonus: weak topics",
+          "text": "Maine ye answers diye: [1-B, 2-C, ...]. Check karo, galat waale topics dobara simple bhasha mein samjhao."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "AI galti kar sakta hai: important points, numbers aur formulas book se ek baar *check* zaroor karna."
+    }
+  ],
+  "slug": "notes"
+}

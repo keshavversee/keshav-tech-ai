@@ -1,0 +1,77 @@
+{
+  "keyword": "LENS",
+  "reel_id": "2026-12-09-1830-photo-to-text",
+  "date": "2026-12-09",
+  "title": "Photo se text copy karo, 2 second mein",
+  "subtitle": "Notes, bills, whiteboard, books: typing band. Android aur iPhone dono ke steps.",
+  "tags": [
+    "phone tricks",
+    "google lens",
+    "iphone"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Android: Google Lens",
+      "items": [
+        {
+          "title": "Google Photos mein photo kholo",
+          "text": "Ya camera app mein Lens icon dabao."
+        },
+        {
+          "title": "Lens dabao",
+          "text": "Neeche wala Lens button."
+        },
+        {
+          "title": "Text select karo",
+          "text": "Text tab chuno, ya ungli se text pe drag karo."
+        },
+        {
+          "title": "Copy",
+          "text": "Copy text dabao, kahin bhi paste karo. Translate bhi wahi milta hai."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "iPhone: Live Text",
+      "items": [
+        {
+          "title": "Photos app mein photo kholo",
+          "text": "Camera mein bhi chalta hai (text pe yellow frame aata hai)."
+        },
+        {
+          "title": "Text pe long press karo",
+          "text": "Ya neeche-right wala Live Text icon dabao."
+        },
+        {
+          "title": "Copy",
+          "text": "Copy ya Translate chuno."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Kaam ke apps",
+      "items": [
+        {
+          "name": "Google Lens",
+          "what": "Android pe Photos/Camera mein built-in",
+          "url": "https://lens.google/",
+          "price": "Free"
+        },
+        {
+          "name": "Google Translate (camera)",
+          "what": "Photo ka text seedha Hindi/English mein",
+          "url": "https://translate.google.com/",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Handwriting saaf ho toh accuracy best aati hai. Copy karne ke baad ek baar padh lena."
+    }
+  ],
+  "slug": "lens"
+}
