@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="hi-Latn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatGPT se 10x better answer: 4-step prompt formula | Keshav Tech Ai</title><meta name="description" content="Bekaar answer AI ki nahi, prompt ki galti hai. Role + Task + Context + Format yaad rakho.">
+<meta property="og:title" content="ChatGPT se 10x better answer: 4-step prompt formula | Keshav Tech Ai"><meta property="og:description" content="Bekaar answer AI ki nahi, prompt ki galti hai. Role + Task + Context + Format yaad rakho.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://keshavbansaltskb.github.io/keshav-tech-ai/r/prompt/">
+<meta property="og:image" content="https://keshavbansaltskb.github.io/keshav-tech-ai/assets/og.png">
+<meta name="theme-color" content="#F2541B">
+<link rel="icon" href="../../assets/avatar.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--acc:#F2541B;--bg:#F6F4EF;--ink:#151312;--mut:#6F6860;--line:#E4DED4;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;}
+a{color:inherit}
+.wrap{max-width:680px;margin:0 auto;padding:20px 18px 64px}
+.top{display:flex;align-items:center;gap:12px;text-decoration:none;margin-bottom:26px}
+.top img{width:44px;height:44px;border-radius:50%}
+.top b{font-weight:800;font-size:18px}
+.lab{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;color:var(--mut);font-size:13px;letter-spacing:.02em}
+h1{font-weight:900;font-size:clamp(30px,8vw,44px);line-height:1.08;letter-spacing:-.02em;margin:6px 0 10px}
+h1 .hi,.hi{color:var(--acc)}
+h2{font-weight:800;font-size:22px;margin:34px 0 12px;display:flex;align-items:center;gap:10px}
+h2:before{content:"";width:10px;height:10px;border-radius:3px;background:var(--acc);flex:none}
+.sub{font-size:17px;color:#3a3532;margin:0 0 6px}
+.kw{display:inline-block;background:var(--ink);color:#fff;font-family:"JetBrains Mono",monospace;font-size:13px;padding:4px 10px;border-radius:999px;margin-top:10px}
+.card{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;margin:10px 0}
+.tool{display:flex;gap:14px;align-items:flex-start;text-decoration:none}
+.num{flex:none;width:34px;height:34px;border-radius:10px;background:var(--acc);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.tool .n{font-weight:800;font-size:17px}
+.tool .w{color:#3a3532;font-size:15px}
+.tool .p{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--mut);margin-top:4px}
+.go{margin-left:auto;flex:none;align-self:center;font-weight:700;color:var(--acc);font-size:14px;white-space:nowrap}
+.step .t{font-weight:800}
+.step .d{color:#3a3532;font-size:15px}
+.pr .t{font-weight:800;font-size:15px;margin-bottom:8px}
+pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:"JetBrains Mono",ui-monospace,Consolas,monospace;font-size:14px;background:#FBFAF7;border:1px dashed var(--line);border-radius:10px;padding:12px}
+code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.92em;background:#EFEAE2;padding:1px 5px;border-radius:5px}
+.copy{margin-top:10px;border:0;background:var(--ink);color:#fff;font:700 14px Poppins,system-ui,sans-serif;padding:9px 16px;border-radius:999px;cursor:pointer}
+.copy.ok{background:#1DB954}
+.note{border-left:4px solid var(--acc);background:#fff;padding:12px 16px;border-radius:0 12px 12px 0;font-size:15px;margin:22px 0}
+.cta{margin-top:40px;background:var(--acc);color:#fff;border-radius:18px;padding:20px}
+.cta b{font-size:19px;font-weight:800}
+.cta a.btn{display:inline-block;margin-top:12px;background:#fff;color:var(--ink);text-decoration:none;font-weight:800;padding:9px 16px;border-radius:999px;margin-right:8px}
+.search{width:100%;font:600 16px Poppins,system-ui,sans-serif;padding:14px 16px;border:2px solid var(--ink);border-radius:14px;background:#fff;margin:14px 0 6px}
+.item{display:block;text-decoration:none}
+.item .t{font-weight:800;font-size:17px;line-height:1.3}
+.item .m{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.pill{font-family:"JetBrains Mono",monospace;font-size:12px;padding:3px 9px;border-radius:999px;background:#EFEAE2}
+.pill.k{background:var(--ink);color:#fff}
+.foot{margin-top:44px;color:var(--mut);font-size:13px;text-align:center}
+.empty{display:none;color:var(--mut);text-align:center;padding:20px}
+</style></head><body><div class="wrap">
+<a class="top" href="../../"><img src="../../assets/avatar.png" alt=""><b>Keshav Tech Ai</b></a><div class="lab">// free resource · 2026-12-09</div><h1>ChatGPT se 10x better answer: 4-step prompt formula</h1><p class="sub">Bekaar answer AI ki nahi, prompt ki galti hai. Role + Task + Context + Format yaad rakho.</p><span class="kw">keyword: PROMPT</span><h2>4-step formula</h2><div class="card step tool"><div class="num">1</div><div style="flex:1;min-width:0"><div class="t">Role</div><div class="d">AI ko batao woh kaun hai: &quot;Tum ek HR expert ho&quot;, &quot;Tum ek fitness coach ho&quot;.</div></div></div><div class="card step tool"><div class="num">2</div><div style="flex:1;min-width:0"><div class="t">Task</div><div class="d">Kya <b class="hi">exactly</b> chahiye, ek line mein: &quot;Mera resume improve karo&quot;.</div></div></div><div class="card step tool"><div class="num">3</div><div style="flex:1;min-width:0"><div class="t">Context</div><div class="d">Apni details: job, experience, goal, deadline, audience.</div></div></div><div class="card step tool"><div class="num">4</div><div style="flex:1;min-width:0"><div class="t">Format</div><div class="d">Answer kaisa chahiye: table, bullet points, 1 page, 5 options.</div></div></div><h2>Copy-paste template</h2><div class="card pr"><div class="t">Khaali template</div><pre>Tum ek [ROLE] ho.
+Mera kaam: [TASK].
+Context: [MERI DETAILS: kaun hoon, kis liye, kya constraints hain].
+Answer [FORMAT] mein do.</pre><button class="copy">Copy</button></div><div class="card pr"><div class="t">Example: resume</div><pre>Tum ek HR expert ho jo 10 saal se tech hiring kar rahe ho.
+Mera resume improve karo.
+Context: Data Analyst job ke liye apply kar raha hoon, fresher hoon, resume ATS-friendly hona chahiye.
+Answer bullet points mein do, aur final resume 1 page ka ho.
+
+[YAHAN RESUME PASTE KARO]</pre><button class="copy">Copy</button></div><div class="card pr"><div class="t">Example: diet plan</div><pre>Tum ek certified nutritionist ho.
+Mere liye 7 din ka diet plan banao.
+Context: vegetarian, 70 kg, weight loss goal, budget kam hai, Indian ghar ka khana.
+Answer table mein do: din, breakfast, lunch, dinner.</pre><button class="copy">Copy</button></div><div class="note">Pehla answer pasand na aaye toh naya chat mat kholo: wahi bolo &quot;isse chhota karo&quot; ya &quot;aur examples do&quot;.</div><div class="cta"><b>Aise hi roz naye AI tricks 🤖</b><div>Follow karo, aur har reel ka resource yahin milega.</div><a class="btn" href="https://www.instagram.com/keshav.techai/" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.youtube.com/channel/UCXYGaxYmIR3dYUjNIVE2QGg" target="_blank" rel="noopener">YouTube</a><a class="btn" href="../../">Saare resources →</a></div><div class="foot">Keshav Tech Ai · AI tools + tech tricks, Hinglish mein</div></div><script>
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
+  const t=b.previousElementSibling.innerText;
+  const done=()=>{b.textContent='Copied ✓';b.classList.add('ok');setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1600)};
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done)}
+  else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();done()}
+}));
+</script></body></html>
