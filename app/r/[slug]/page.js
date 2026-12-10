@@ -58,7 +58,7 @@ export default async function ResourcePage({ params }) {
       <div className="cta">
         <h2>Aise hi roz naye AI tricks</h2>
         <a href="https://www.instagram.com/keshav.techai/" target="_blank" rel="noopener noreferrer">Instagram pe follow</a>
-        <a href="https://www.youtube.com/channel/UCXYGaxYmIR3dYUjNIVE2QGg" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.youtube.com/@keshav.techai" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a href="/resources">Saare resources</a>
       </div>
       <footer>© Keshav Tech Ai · <a href="https://keshavbansal.in">keshavbansal.in</a></footer>
