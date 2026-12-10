@@ -1,0 +1,85 @@
+{
+  "keyword": "REEL",
+  "slug": "reel",
+  "reel_id": "2026-12-11-0900-claude-reels-3-steps",
+  "date": "2026-12-11",
+  "title": "Claude se reels kaise banate hain: 3 aasan steps",
+  "subtitle": "Claude Code + 2 free tools = script, voiceover, animation aur captions wali poori reel. Bina ghanton ki editing.",
+  "tags": [
+    "claude code",
+    "reels",
+    "free tools"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Kya chahiye",
+      "items": [
+        {
+          "name": "Claude desktop app",
+          "what": "Isme *Code* tab hota hai (Claude Code). Ye reel banane ka kaam karta hai",
+          "url": "https://claude.ai/download",
+          "price": "Code ke liye paid plan"
+        },
+        {
+          "name": "FFmpeg",
+          "what": "Video cut, merge, music aur export",
+          "url": "https://ffmpeg.org/download.html",
+          "price": "Free · open source"
+        },
+        {
+          "name": "HyperFrames",
+          "what": "HTML se MP4: animations, 3D cards aur captions",
+          "url": "https://hyperframes.heygen.com",
+          "price": "Free · open source"
+        },
+        {
+          "name": "Google AI Studio (Gemini voice)",
+          "what": "Free API key, realistic Hindi/Hinglish AI voiceover ke liye (optional)",
+          "url": "https://aistudio.google.com/apikey",
+          "price": "Free tier"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "3 aasan steps",
+      "items": [
+        {
+          "title": "Claude desktop app lo",
+          "text": "Download karo, login karo aur *Code* tab kholo. Claude Code ke liye Pro ya usse upar ka plan chahiye."
+        },
+        {
+          "title": "Folder banao aur Claude Code mein kholo",
+          "text": "Ek khaali folder banao, jaise `reel-studio`, aur Claude Code mein wahi folder select karo. Phir neeche wala setup prompt bhejo: Claude khud FFmpeg aur HyperFrames install karke test karega."
+        },
+        {
+          "title": "Topic likho",
+          "text": "Bas topic likho. Claude script, voiceover, visuals, captions aur sound effects lagakar MP4 bana dega. Pehli reel ke baad feedback do, wo agli reel mein yaad rakhega."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "1. Setup",
+          "text": "Is folder mein mere liye reel banane ka setup karo: FFmpeg aur HyperFrames install karo, har tool ka chhota test chalao, aur batao sab theek hai ya nahi. Koi account, password ya API key chahiye ho to mujhe batao, main khud daalunga."
+        },
+        {
+          "title": "2. Pehli reel",
+          "text": "Topic: \"Excel ke 3 tricks jo time bachate hain\". 30-40 second ki vertical reel (1080x1920) banao, Hinglish mein: pehle 3 second mein strong hook, phir 3 points, end mein Save/Follow CTA. Script, AI voiceover, animated visuals, word-by-word captions aur sound effects lagao, aur MP4 export karo."
+        },
+        {
+          "title": "3. Sudhaar",
+          "text": "Reel ko frame by frame check karo: voice, caption aur scene sync mein hain? Koi text overlap ya khaali screen to nahi? Jo galat ho wo theek karke dobara render karo."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Tools free hain; sirf Claude Code ke liye Claude ka paid plan chahiye. Account aur API key hamesha khud banao, kisi ko share mat karo."
+    }
+  ]
+}

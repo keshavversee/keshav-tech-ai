@@ -1,0 +1,71 @@
+{
+  "keyword": "WEBSITE",
+  "slug": "website",
+  "reel_id": "2026-12-11-1830-portfolio-website",
+  "date": "2026-12-11",
+  "title": "Claude se portfolio website, 3 aasan steps",
+  "subtitle": "Bina coding ke apni portfolio website banao aur *free* mein live karo. Prompt copy karo, bas.",
+  "tags": [
+    "claude",
+    "website",
+    "no code"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "3 aasan steps",
+      "items": [
+        {
+          "title": "Prompt likho",
+          "text": "Claude (claude.ai) kholo aur neeche wala prompt apni details ke saath bhejo."
+        },
+        {
+          "title": "Preview dekho, changes bolo",
+          "text": "Claude website bana ke preview dikhata hai. Jo pasand na aaye bolo: dark theme, photo, colours, sections."
+        },
+        {
+          "title": "Free mein live karo",
+          "text": "HTML file download karo, ek folder mein rakho (naam `index.html` rakho), aur wo folder *Netlify Drop* pe drag karo. Kuch seconds mein live link mil jaata hai. Site hamesha ke liye rakhne ke liye free Netlify account bana lo."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "1. Website banao",
+          "text": "Meri portfolio website banao, ek hi HTML file mein (CSS andar hi), mobile-friendly aur modern design ke saath.\nNaam: [aapka naam]\nMain kya karta/karti hoon: [jaise B.Tech student, video editor]\nSkills: [skill 1, skill 2, skill 3]\nProjects: [project 1 - ek line], [project 2 - ek line]\nContact: [email / LinkedIn / Instagram]\nSections: Hero, About, Skills, Projects, Contact."
+        },
+        {
+          "title": "2. Changes",
+          "text": "Dark theme karo, upar meri photo ke liye gol jagah rakho, projects ko cards mein dikhao, aur har section pe halka scroll animation lagao."
+        },
+        {
+          "title": "3. Final check",
+          "text": "Poori file check karo: mobile pe kuch bahar to nahi ja raha, saare links kaam kar rahe hain? Final code ek hi index.html file mein do."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "title": "Free mein live karne ke tools",
+      "items": [
+        {
+          "name": "Netlify Drop",
+          "what": "Folder drag karo, live link pao",
+          "url": "https://app.netlify.com/drop"
+        },
+        {
+          "name": "GitHub Pages",
+          "what": "GitHub account se free hosting (thoda setup)",
+          "url": "https://pages.github.com"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Link resume aur LinkedIn mein daalo. Apni personal details (phone number, address) public website pe soch samajh ke daalo."
+    }
+  ]
+}

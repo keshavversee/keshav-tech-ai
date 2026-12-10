@@ -18,6 +18,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/lens",
       "title": "Photo se text copy karo, 2 second mein"
     },
+    "MEMORY": {
+      "url": "https://keshav-tech-ai.vercel.app/r/memory",
+      "title": "AI ko sab yaad kaise rehta hai? Context window"
+    },
     "NOTES": {
       "url": "https://keshav-tech-ai.vercel.app/r/notes",
       "title": "200 page PDF? AI se notes aur quiz 1 minute mein"
@@ -26,6 +30,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/prompt",
       "title": "ChatGPT se 10x better answer: 4-step prompt formula"
     },
+    "REEL": {
+      "url": "https://keshav-tech-ai.vercel.app/r/reel",
+      "title": "Claude se reels kaise banate hain: 3 aasan steps"
+    },
     "RESUME": {
       "url": "https://keshav-tech-ai.vercel.app/r/resume",
       "title": "Resume ATS-friendly banao: 3 AI prompts"
@@ -33,6 +41,10 @@
     "SETUP": {
       "url": "https://keshav-tech-ai.vercel.app/r/setup",
       "title": "Part 2: Claude se reels banane ka setup, 5 steps"
+    },
+    "WEBSITE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/website",
+      "title": "Claude se portfolio website, 3 aasan steps"
     }
   }
 }

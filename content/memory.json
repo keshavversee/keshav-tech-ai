@@ -1,0 +1,75 @@
+{
+  "keyword": "MEMORY",
+  "slug": "memory",
+  "reel_id": "2026-12-11-1300-ai-memory",
+  "date": "2026-12-11",
+  "title": "AI ko sab yaad kaise rehta hai? Context window",
+  "subtitle": "ChatGPT, Claude aur Gemini ki *memory* ek notebook jaisi hai. Kitni badi hai, aur bharne pe kya karein.",
+  "tags": [
+    "chatgpt",
+    "context window",
+    "ai basics"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Simple samjho",
+      "items": [
+        {
+          "title": "Context window = AI ki notebook",
+          "text": "Ek baar mein AI jitna text dekh sakta hai (tumhara sawaal, pichhli chat, files), wo uski context window hai."
+        },
+        {
+          "title": "Tokens mein naapte hain",
+          "text": "Ek token yaani ek chhota shabd ya shabd ka tukda. English mein 1,000 tokens lagbhag 750 words. Hindi/Hinglish mein usually zyada tokens lagte hain."
+        },
+        {
+          "title": "Notebook bhari to purani baat bahar",
+          "text": "Lambi chat mein jab limit aati hai, to shuru ki baatein AI ki nazar se bahar ho sakti hain. Isliye wo pehli baat bhool jaata hai."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Notebook kitni badi hui",
+      "items": [
+        {
+          "name": "GPT-3 (2020)",
+          "what": "Lagbhag 2,048 tokens",
+          "url": "https://arxiv.org/abs/2005.14165",
+          "price": "2K"
+        },
+        {
+          "name": "GPT-4 (2023)",
+          "what": "8,192 aur 32,768 tokens wale versions",
+          "url": "https://openai.com/index/gpt-4-research/",
+          "price": "8K-32K"
+        },
+        {
+          "name": "Gemini 1.5 Pro (2024)",
+          "what": "10 lakh (1 million) tokens tak",
+          "url": "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/",
+          "price": "1M"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Pro tip: lambi chat ka summary",
+      "items": [
+        {
+          "title": "Summary prompt (purani chat mein bhejo)",
+          "text": "Is poori chat ka short summary do: mera goal, ab tak ke important decisions, final answers, aur jo kaam abhi baaki hai. Aise likho ki main ise nayi chat mein paste karke wahin se aage badh sakun."
+        },
+        {
+          "title": "Nayi chat ka pehla message",
+          "text": "Ye meri pichhli chat ka summary hai. Isse context samjho aur 'baaki kaam' wale point se aage madad karo:\n\n[yahan summary paste karo]"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Numbers alag-alag model versions mein badalte rehte hain; latest limit har company ki official site pe dekho."
+    }
+  ]
+}
