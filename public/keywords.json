@@ -45,6 +45,10 @@
     "WEBSITE": {
       "url": "https://keshav-tech-ai.vercel.app/r/website",
       "title": "Claude se portfolio website, 3 aasan steps"
+    },
+    "AGENT": {
+      "url": "https://keshav-tech-ai.vercel.app/r/agent",
+      "title": "6 AI Agents se automated Reel Creation Setup"
     }
   }
 }
