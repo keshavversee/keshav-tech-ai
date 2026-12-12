@@ -1,0 +1,153 @@
+{
+  "keyword": "AGENT",
+  "slug": "agent",
+  "reel_id": "2026-12-12-ai-reel-automation-six-agents",
+  "date": "2026-12-12",
+  "title": "6 AI Agents se automated Reel Creation Setup",
+  "subtitle": "Research se lekar upload tak: ek AI content pipeline ka blueprint. AI kaam kare, lekin final approval aapke paas rahe.",
+  "tags": [
+    "Claude Code",
+    "AI Agents",
+    "Reel Automation",
+    "Content Workflow"
+  ],
+  "sections": [
+    {
+      "type": "note",
+      "title": "Pehle ek baat samjho",
+      "text": "Ye resource video mein dikhaye gaye *6-agent workflow* ka practical blueprint hai. Sirf prompt paste karne se complete automation magically ready nahi hota. Har agent ko tools, permissions, input/output format aur integrations ke saath configure karna hota hai. Instagram auto-publishing ke liye supported API access aur account permissions bhi chahiye."
+    },
+    {
+      "type": "steps",
+      "title": "System kaise kaam karta hai",
+      "items": [
+        {
+          "title": "Research Agent — viral topic dhundho",
+          "text": "Niche, audience aur recent trends ke hisaab se topic ideas collect karta hai. Har idea ke saath source, relevance aur video angle note kare."
+        },
+        {
+          "title": "Script Agent — fresh script likho",
+          "text": "Selected topic par Hook → Problem → Twist → CTA structure mein short Hinglish script banata hai. Har claim ko research notes se verify karna hai."
+        },
+        {
+          "title": "Production Agent — voice aur visuals",
+          "text": "Approved script ko scenes mein todta hai; voiceover, animations, captions aur sound effects prepare karke vertical video render karwata hai."
+        },
+        {
+          "title": "Editor Agent — frame-by-frame check",
+          "text": "Rendered video ke frames, captions, voice sync, spelling, safe margins, black frames, audio levels aur ending CTA ko inspect karta hai. Issues ki timestamped report deta hai."
+        },
+        {
+          "title": "Approval Agent / Human gate — approve ya revise",
+          "text": "Aap preview dekhkar approve, reject ya changes request karte ho. Approval ke bina publish step aage nahi badhna chahiye."
+        },
+        {
+          "title": "Upload Agent — schedule aur publish",
+          "text": "Approved final video, caption, hashtags aur schedule ko publishing workflow mein bhejta hai. Publish status aur post URL log karta hai."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Core tools aur integrations",
+      "items": [
+        {
+          "name": "Claude Code",
+          "what": "Project folder, agent instructions, scripts aur workflow ko coordinate karne ke liye. Official setup guide dekhein.",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+          "price": "Plan / usage limits apply"
+        },
+        {
+          "name": "FFmpeg",
+          "what": "Video/audio processing, trimming, mixing aur final MP4 export.",
+          "url": "https://ffmpeg.org/",
+          "price": "Free · open source"
+        },
+        {
+          "name": "HyperFrames",
+          "what": "HTML-based animated scenes aur motion graphics ko video workflow mein use karne ke liye.",
+          "url": "https://hyperframes.heygen.com/",
+          "price": "Project terms check karein"
+        },
+        {
+          "name": "Google AI Studio",
+          "what": "Gemini models aur voice/audio capabilities ko test karne ke liye; availability/model limits badal sakte hain.",
+          "url": "https://aistudio.google.com/",
+          "price": "Model aur usage ke hisaab se"
+        },
+        {
+          "name": "Instagram Platform",
+          "what": "Eligible professional account par publishing integration ke liye official API documentation.",
+          "url": "https://developers.facebook.com/docs/instagram-platform/content-publishing/",
+          "price": "Eligibility, permissions aur limits apply"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste agent prompts",
+      "items": [
+        {
+          "title": "1. Research Agent",
+          "text": "You are my Instagram Reel Research Agent for the brand Keshav Tech AI. Audience: Hindi/Hinglish viewers interested in AI tools, coding and practical automation. Research current, relevant topics using accessible sources. Return 10 ideas in a table with: topic, audience problem, why it matters now, 1-line angle, reliable source URLs, and confidence. Do not invent trends, stats or sources. Flag claims that need verification. Do not write the script yet."
+        },
+        {
+          "title": "2. Script Agent",
+          "text": "You are my short-form video Script Agent. Use only the approved research brief below. Write a 25–40 second Hinglish Reel using this order: Hook (first 2–3 seconds), Problem, Twist/solution, CTA. Keep spoken language natural and conversational, not robotic. Give: spoken voiceover, scene-by-scene visual direction, on-screen text, and caption draft. Keep each on-screen line short. Mark any factual claim that still needs checking. Research brief: [PASTE APPROVED BRIEF]"
+        },
+        {
+          "title": "3. Production Agent",
+          "text": "You are my Reel Production Agent. Turn this approved script into a vertical 9:16 video plan (1080x1920). Create a scene timeline with durations, voiceover lines, animation instructions, captions, transitions and sound effects. Use readable typography, strong visual hierarchy and quick pacing without making text hard to read. Use only assets I own, generated assets, or assets with clear reuse rights. Keep music and sound effects licensed. Render a draft MP4 and report the output file path. Script: [PASTE APPROVED SCRIPT]"
+        },
+        {
+          "title": "4. Editor / Frame-check Agent",
+          "text": "You are the quality-control editor. Inspect the rendered video from beginning to end, sampling frames frequently enough to catch visual errors and checking audio separately. Check: hook readability, spelling, caption/voice sync, text safe margins, contrast, scene continuity, blank/black frames, abrupt cuts, voice clarity, music level, SFX timing, watermark/logo placement and final CTA. Return a timestamped issue list with severity and exact fix. Do not claim a check was completed if you could not inspect the relevant frames/audio. Video: [VIDEO FILE PATH]"
+        },
+        {
+          "title": "5. Approval Gate",
+          "text": "Prepare an approval summary for the human reviewer. Include the video preview/file, final script, caption, hashtags, duration, unresolved issues and proposed publish time. Ask for an explicit APPROVE or CHANGES decision. If the decision is not exactly approval, do not publish, schedule, or call the upload integration."
+        },
+        {
+          "title": "6. Upload Agent",
+          "text": "You are the publishing agent. Proceed only when an explicit human APPROVE decision and the final approved video/caption are present. Check that the connected Instagram account and publishing permissions are valid. Schedule only for the confirmed date/time and timezone. If API publishing is unavailable, explain that and provide the final files for manual upload. Never report success until the platform confirms publication. Return status, scheduled/published time and post URL."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Master setup prompt — Claude Code",
+      "items": [
+        {
+          "title": "Build the project foundation",
+          "text": "Build a modular AI Reel Creation workspace in this folder for my brand Keshav Tech AI. First inspect the environment and explain the proposed architecture before installing packages or changing system settings. Create separate modules/instructions for: research-agent, script-agent, production-agent, editor-agent, approval-gate and upload-agent. Define a clear input/output JSON contract for every stage and save outputs in an organised project folder. The pipeline must run in this order: research → human topic selection → script → human script approval → production → frame/audio quality check → human final approval → upload/schedule. Never bypass either approval gate. Use FFmpeg for media processing where appropriate and an animation renderer such as HyperFrames only after verifying current installation instructions. Keep API keys in environment variables or a local secrets file excluded from Git; never print or commit secrets. Use licensed/generated media only. For Instagram publishing, use the official supported API only; if account eligibility or permissions are missing, stop and provide a manual-upload fallback. Add logs, clear error handling, a dry-run mode and a README with setup instructions. Do not claim any integration works until you have tested it. Start by showing me the architecture, dependencies, required accounts and costs; wait for my confirmation before installing or making external changes."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Recommended build order",
+      "items": [
+        {
+          "title": "Pehle manual workflow chalao",
+          "text": "Research aur script agents ke prompts test karo. Har output ko manually review karo; pehle din se auto-publish enable mat karo."
+        },
+        {
+          "title": "Production ko automate karo",
+          "text": "Voice, visuals, captions aur render ko ek repeatable pipeline banao. Har run ka project folder aur output file save karo."
+        },
+        {
+          "title": "Quality checks add karo",
+          "text": "Editor Agent se timestamped report lo. Critical issue ho to render revise karke dobara inspect karo."
+        },
+        {
+          "title": "Approval ke baad hi upload",
+          "text": "Final approval ke bina upload agent ko run na karne do. API support na mile to manual upload use karo."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "*Reality check:* Viral reach guarantee nahi hoti. Trend research, AI voice, generated visuals aur auto-publishing ki quality ko har Reel par review karna zaroori hai. Platform API access, model pricing, free tiers aur tool features change ho sakte hain—official docs se current details verify karein."
+    }
+  ]
+}
