@@ -1,0 +1,160 @@
+{
+  "keyword": "CLAUDE",
+  "slug": "claude",
+  "reel_id": "2026-12-13-claude-ai-phone",
+  "date": "2026-12-13",
+  "title": "Claude AI Phone se Kaise Use Karein — 5 Practical Tricks",
+  "subtitle": "Mobile par Claude se scripts likho, PDFs samjho, images par sawaal poochho aur voice conversation try karo.",
+  "tags": [
+    "Claude AI",
+    "AI Tools",
+    "Mobile AI",
+    "Hinglish Tutorials"
+  ],
+  "sections": [
+    {
+      "type": "note",
+      "title": "Is guide mein kya milega",
+      "text": "Ye beginner-friendly guide hai. Claude ke features, file support, Voice Mode aur usage limits account, region, app version aur plan ke hisaab se badal sakte hain. App mein jo options available hon, unhi ka use karein."
+    },
+    {
+      "type": "steps",
+      "title": "1. Phone par Claude shuru karein",
+      "items": [
+        {
+          "title": "Official app ya website kholo",
+          "text": "Android par Google Play Store ya iPhone par App Store se official Claude app install karein. Browser se https://claude.ai bhi open kar sakte hain."
+        },
+        {
+          "title": "Sign in karo",
+          "text": "Apne account se sign in ya account create karein. Naya chat start karne ke liye message box use karein."
+        },
+        {
+          "title": "Task clearly batao",
+          "text": "Claude ko topic, audience, language aur output format batao. Password, OTP, bank details ya confidential files share na karein."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "2. Reel script likhwao",
+      "items": [
+        {
+          "title": "Copy-paste prompt",
+          "text": "Act as a short-form video scriptwriter. Create a 30-second Instagram Reel script in natural Hinglish about [TOPIC]. Start with a strong 2-second hook, explain 3 useful points with simple examples, and end with a clear CTA. Also give scene-by-scene visual ideas and short on-screen text. Keep the voice natural, not robotic. Do not invent facts."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "3. PDF ko simple language mein samjho",
+      "items": [
+        {
+          "title": "PDF attach karo",
+          "text": "Chat mein attachment button dikhe to PDF select karke upload karein. File upload availability aur limits plan/account ke mutabik ho sakti hain."
+        },
+        {
+          "title": "Summary maango",
+          "text": "Upload ke baad neeche diya prompt bhejein. Important numbers aur deadlines ko original PDF se verify zaroor karein."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "PDF ke liye prompt",
+      "items": [
+        {
+          "title": "Copy-paste prompt",
+          "text": "Read the attached PDF and explain it in simple Hinglish. Give me: (1) a short summary, (2) the 5 most important points, (3) difficult terms with easy meanings, and (4) deadlines, numbers or action items. Mention page numbers where possible. If something is not present in the PDF, say so instead of guessing."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "4. Photo ke baare mein sawaal poochho",
+      "items": [
+        {
+          "title": "Image add karo",
+          "text": "Agar chat mein image attachment option available hai, photo upload karein ya camera se image select karein."
+        },
+        {
+          "title": "Specific sawaal poochho",
+          "text": "Image mein kya identify karna hai, clearly batao. Claude se visible information aur uncertain details alag-alag batane ko kaho."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Image ke liye prompt",
+      "items": [
+        {
+          "title": "Copy-paste prompt",
+          "text": "Describe what is clearly visible in this image. Then answer this question: [YOUR QUESTION]. Separate what you can directly observe from anything uncertain. Do not guess hidden details."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "5. Voice conversation try karo",
+      "items": [
+        {
+          "title": "Voice option check karo",
+          "text": "Claude app mein Voice Mode ka option available ho to use open karke naturally baat karein. Feature availability aur limits account/app ke hisaab se vary kar sakti hain."
+        },
+        {
+          "title": "Practice idea",
+          "text": "Interview practice, topic explanation, brainstorming ya English speaking practice ke liye voice conversation try kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Voice practice ke liye bolkar dekhein",
+      "items": [
+        {
+          "title": "Try saying",
+          "text": "Explain [TOPIC] to me in simple Hinglish, like a patient teacher. Ask me one question at a time, wait for my answer, and correct my mistakes with a short explanation."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "6. Caption aur hashtags banwao",
+      "items": [
+        {
+          "title": "Copy-paste prompt",
+          "text": "Write an Instagram caption for this Reel: [DESCRIBE YOUR REEL]. Audience: Hindi/Hinglish-speaking beginners interested in AI and technology. Give me one strong opening line, a concise useful caption, one genuine comment CTA, and 5 relevant hashtags. Avoid fake claims and generic promises."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Official links",
+      "items": [
+        {
+          "name": "Claude Web",
+          "what": "Claude ko mobile browser mein use karein.",
+          "url": "https://claude.ai",
+          "price": "Free and paid plans; limits apply"
+        },
+        {
+          "name": "Claude Mobile App",
+          "what": "Official mobile app details.",
+          "url": "https://www.anthropic.com/claude",
+          "price": "Availability varies by platform/region"
+        },
+        {
+          "name": "Claude Help Centre",
+          "what": "Features, account aur troubleshooting ke official articles.",
+          "url": "https://support.anthropic.com/",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Important tips",
+      "text": "AI kabhi-kabhi galat jawab de sakta hai. Facts, dates, prices, legal/medical/financial information verify karein. Free-plan usage limits badal sakti hain; latest limits app mein check karein."
+    }
+  ]
+}
