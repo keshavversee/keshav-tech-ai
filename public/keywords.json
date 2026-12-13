@@ -53,6 +53,10 @@
     "CLAUDE": {
       "url": "https://keshav-tech-ai.vercel.app/r/claude",
       "title": "Claude AI Phone se Kaise Use Karein — 5 Practical Tricks"
+    },
+    "MACHINE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/machine",
+      "title": "AI Reel Creation Machine — Claude Code Workflow, Tools & Prompts"
     }
   }
 }
