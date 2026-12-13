@@ -1,0 +1,138 @@
+{
+  "keyword": "CODE",
+  "slug": "code",
+  "reel_id": "2026-12-14-screenshot-to-code",
+  "date": "2026-12-14",
+  "title": "Screenshot to Code — Website UI ko HTML/Tailwind mein Convert Karo",
+  "subtitle": "Screenshot upload se live preview tak: open-source screenshot-to-code setup, API keys, tools aur copy-paste prompts.",
+  "tags": [
+    "Screenshot to Code",
+    "Frontend AI",
+    "HTML",
+    "Tailwind CSS",
+    "React",
+    "Vue"
+  ],
+  "sections": [
+    {
+      "type": "note",
+      "title": "Video ka workflow",
+      "text": "Video mein coffee website ka screenshot diya gaya hai. GitHub par abi/screenshot-to-code project open hota hai. Phir 4-step flow dikhaya gaya hai: screenshot upload, HTML + Tailwind select, API key add, Generate. Tool screenshot analyse karke code likhta hai aur live preview deta hai; phir developer generated code ko edit karke apne project mein use karta hai."
+    },
+    {
+      "type": "tools",
+      "title": "Tools & official links",
+      "items": [
+        {
+          "name": "Screenshot to Code — GitHub",
+          "what": "Screenshot, mockup, Figma design aur screen recording se frontend code generate karne wala open-source project.",
+          "url": "https://github.com/abi/screenshot-to-code",
+          "price": "MIT license; check repository for current requirements"
+        },
+        {
+          "name": "Hosted Screenshot to Code",
+          "what": "Hosted version ko local installation ke bina try kar sakte ho; hosted service ki apni pricing/terms ho sakti hain.",
+          "url": "https://screenshottocode.com/",
+          "price": "Check current hosted pricing"
+        },
+        {
+          "name": "Python",
+          "what": "Local backend environment ke liye.",
+          "url": "https://www.python.org/downloads/",
+          "price": "Free"
+        },
+        {
+          "name": "Poetry",
+          "what": "Backend Python dependencies install/manage karne ke liye.",
+          "url": "https://python-poetry.org/docs/",
+          "price": "Free"
+        },
+        {
+          "name": "Node.js",
+          "what": "Frontend tooling ke liye Node runtime.",
+          "url": "https://nodejs.org/",
+          "price": "Free"
+        },
+        {
+          "name": "pnpm",
+          "what": "Frontend package manager; repository setup instructions follow karein.",
+          "url": "https://pnpm.io/installation",
+          "price": "Free"
+        },
+        {
+          "name": "Playwright",
+          "what": "Chromium install karke generated page ka optional browser preview/visual check.",
+          "url": "https://playwright.dev/python/docs/intro",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "4-step flow from the Reel",
+      "items": [
+        {
+          "title": "1. Screenshot upload",
+          "text": "Website ka screenshot, mockup ya supported design reference upload karo. Clear, high-resolution screenshot better starting point hota hai."
+        },
+        {
+          "title": "2. Stack select",
+          "text": "Video mein HTML + Tailwind select hota hai. Repository ke current README mein HTML + Tailwind, HTML + CSS, React + Tailwind, Vue + Tailwind, Bootstrap aur Ionic + Tailwind listed hain."
+        },
+        {
+          "title": "3. API key add",
+          "text": "Local setup mein kam se kam ek supported model provider key chahiye: OpenAI, Anthropic ya Gemini. Gemini aur Replicate optional/strongly recommended capabilities add karte hain; current README ke mutabik video mode ke liye Gemini key required hai. Keys ko .env ya app settings mein rakho; GitHub par commit mat karo."
+        },
+        {
+          "title": "4. Generate, preview & edit",
+          "text": "Generate karo, streamed code aur preview check karo. Output ko apne app ke components, routes, responsive breakpoints aur accessibility requirements ke hisaab se manually refine karo. Screenshot ka pixel-perfect clone guarantee nahi hota."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Local setup overview",
+      "items": [
+        {
+          "title": "Backend",
+          "text": "Repository clone karke backend folder mein jao, Poetry dependencies install karo, required provider key backend/.env mein rakho, Playwright Chromium install karo (optional preview ke liye), phir README ke current command se FastAPI backend start karo."
+        },
+        {
+          "title": "Frontend",
+          "text": "Frontend folder mein pnpm install chalao, phir pnpm dev. Frontend backend se connect ho raha hai aur expected backend port/config match karta hai, ye verify karo."
+        },
+        {
+          "title": "Secrets",
+          "text": "API keys ko screenshots, source code, public repo ya client-side variables mein expose mat karo. .env ko Git ignore mein rakho. Usage-based API charges ho sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts for better output",
+      "items": [
+        {
+          "title": "1. Screenshot analysis before coding",
+          "text": "Analyse the attached website screenshot before writing code. Describe the layout hierarchy, container widths, spacing, typography, colours, borders, shadows, imagery, buttons, cards and responsive assumptions. List any elements that are unclear. Do not invent text or assets that cannot be seen. Then propose a component breakdown."
+        },
+        {
+          "title": "2. Generate HTML + Tailwind",
+          "text": "Recreate the attached screenshot as a responsive page using semantic HTML and Tailwind CSS. Match the visible layout, spacing, typography, colours and component hierarchy as closely as practical. Use reusable components, accessible labels, keyboard-friendly controls and responsive breakpoints. If an image/logo asset is not available, use a clearly marked placeholder rather than inventing a brand asset. Return complete runnable code."
+        },
+        {
+          "title": "3. Improve visual fidelity",
+          "text": "Compare the current browser preview with the reference screenshot. List the five largest visual differences in order of impact: geometry, spacing, typography, colours, images and alignment. Fix only those differences, then render another preview. Do not claim pixel-perfect accuracy unless you have actually compared the rendered output."
+        },
+        {
+          "title": "4. Make it production-ready",
+          "text": "Refactor this generated page for my existing project. Preserve the project's framework, routing, design tokens and coding conventions. Add responsive behaviour, semantic HTML, accessible focus states, form labels and sensible component boundaries. Do not replace existing project configuration without explaining why. List any placeholder assets or unfinished interactions."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Reality check",
+      "text": "AI-generated frontend is a starting point, not a guaranteed production-ready website. Check mobile responsiveness, accessibility, forms, navigation, asset rights, security and real backend behaviour. Local setup needs model API access and may incur provider usage charges. Hosted version pricing is separate from the open-source repo."
+    }
+  ]
+}
