@@ -57,6 +57,18 @@
     "MACHINE": {
       "url": "https://keshav-tech-ai.vercel.app/r/machine",
       "title": "AI Reel Creation Machine — Claude Code Workflow, Tools & Prompts"
+    },
+    "API": {
+      "url": "https://keshav-tech-ai.vercel.app/r/api",
+      "title": "API Anything — Website ko AI Agent ke liye API banao"
+    },
+    "DUET": {
+      "url": "https://keshav-tech-ai.vercel.app/r/duet",
+      "title": "Claude Duet — Proactive AI Assistant: Email, Calendar & Workflow"
+    },
+    "CODE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/code",
+      "title": "Screenshot to Code — Website UI ko HTML/Tailwind mein Convert Karo"
     }
   }
 }
