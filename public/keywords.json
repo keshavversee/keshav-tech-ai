@@ -49,6 +49,10 @@
     "AGENT": {
       "url": "https://keshav-tech-ai.vercel.app/r/agent",
       "title": "6 AI Agents se automated Reel Creation Setup"
+    },
+    "CLAUDE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/claude",
+      "title": "Claude AI Phone se Kaise Use Karein — 5 Practical Tricks"
     }
   }
 }
