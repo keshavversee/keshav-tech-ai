@@ -1,0 +1,152 @@
+{
+  "keyword": "MACHINE",
+  "slug": "machine",
+  "reel_id": "2026-12-13-ai-reel-creation-machine",
+  "date": "2026-12-13",
+  "title": "AI Reel Creation Machine — Claude Code Workflow, Tools & Prompts",
+  "subtitle": "Research se lekar script, voiceover, visuals, captions aur human approval tak ek practical AI-assisted Reel pipeline.",
+  "tags": [
+    "Claude Code",
+    "AI Reel Automation",
+    "FFmpeg",
+    "Whisper",
+    "Remotion",
+    "Content Workflow"
+  ],
+  "sections": [
+    {
+      "type": "note",
+      "title": "Video mein dikhaya gaya workflow",
+      "text": "Is Reel mein 4:00 AM par workflow start hota dikhaya gaya hai. Claude ko 'Aaj ka kaam shuru karo' command di jaati hai; system AI Tools Hindi niche mein 24 Reel ideas dhoondhta hai, Top 3 shortlist karta hai, transcript analyse karta hai, Hook/Problem/Twist/CTA script banata hai, voiceover, 3D visuals, captions, sound effects aur frame check karta hai. End mein creator approval deta hai. Video ek conceptual workflow/demo dikhata hai; 78%/98% style-match numbers ko independently verified benchmark na samjhein."
+    },
+    {
+      "type": "steps",
+      "title": "Complete workflow — step by step",
+      "items": [
+        {
+          "title": "1. Daily research brief",
+          "text": "Claude ko niche, audience aur content goal do. Approved sources se relevant Reel topics collect karo. Har idea ke saath source URL, date, angle aur audience problem note karo. 'Viral' hone ki guarantee mat samjho."
+        },
+        {
+          "title": "2. 24 ideas se Top 3 shortlist",
+          "text": "Ideas ko relevance, freshness, usefulness, originality aur production effort par score karo. Top 3 recommend karo, lekin final topic creator choose kare."
+        },
+        {
+          "title": "3. Transcript & structure analysis",
+          "text": "Sirf public/authorised ya creator-owned videos ka transcript analyse karo. Word-by-word transcript ko Hook (0–3 sec), Problem (3–8 sec), Twist (8–20 sec), CTA (last 5 sec) mein map karo. Kisi creator ki exact script, voice ya distinctive style copy na karo."
+        },
+        {
+          "title": "4. Original script",
+          "text": "Selected idea se fresh Hinglish script banao. Reference se sirf high-level structure seekho; wording, examples aur visuals original rakho."
+        },
+        {
+          "title": "5. Voiceover & visuals",
+          "text": "Approved script se licensed/consented voiceover aur original/generated visuals banao. 9:16 vertical composition, readable typography aur consistent brand colours use karo."
+        },
+        {
+          "title": "6. Captions, sound & editing",
+          "text": "Word-by-word captions, sound effects, transitions aur background music add karo. Music/SFX ke rights confirm karo."
+        },
+        {
+          "title": "7. Frame-by-frame QA",
+          "text": "Rendered video ko start-to-end inspect karo. Spelling, caption sync, voice clarity, safe margins, blank frames, pacing, audio levels aur CTA check karo. Problems timestamp ke saath report karo."
+        },
+        {
+          "title": "8. Human approval",
+          "text": "Creator ko preview, caption, hashtags aur QA report dikhao. Explicit APPROVE ke bina publish/schedule mat karo."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Tools used to build a similar workflow",
+      "items": [
+        {
+          "name": "Claude Code",
+          "what": "Project files, prompts, agents aur workflow orchestration ke liye. Tool permissions aur plan limits check karein.",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+          "price": "Plan and usage limits apply"
+        },
+        {
+          "name": "FFmpeg",
+          "what": "Video render, trim, audio mix, subtitles burn-in aur format conversion.",
+          "url": "https://ffmpeg.org/",
+          "price": "Free · open source"
+        },
+        {
+          "name": "faster-whisper",
+          "what": "Audio transcription ke liye local Whisper implementation. Sirf permitted/owned audio use karein.",
+          "url": "https://github.com/SYSTRAN/faster-whisper",
+          "price": "Free · open source; hardware required"
+        },
+        {
+          "name": "Remotion",
+          "what": "React-based programmatic video scenes, motion graphics aur captions.",
+          "url": "https://www.remotion.dev/",
+          "price": "Check current license and pricing"
+        },
+        {
+          "name": "HyperFrames",
+          "what": "HTML-based animated scenes aur video workflow experiments.",
+          "url": "https://hyperframes.heygen.com/",
+          "price": "Check current project terms"
+        },
+        {
+          "name": "Google AI Studio",
+          "what": "Voice/audio generation experiments ke liye; model availability, usage and terms vary.",
+          "url": "https://aistudio.google.com/",
+          "price": "Model and usage dependent"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts for each stage",
+      "items": [
+        {
+          "title": "1. Daily Research Agent",
+          "text": "You are the research assistant for Keshav Tech Ai. Niche: practical AI tools, Claude Code and automation. Audience: Hindi/Hinglish beginners and creators. Find 24 timely Reel topic ideas from sources I am authorised to access. For each idea return: topic, audience problem, source URL, source date, why it matters, originality angle, and a 1–5 score for relevance, usefulness, freshness and production effort. Do not invent sources, metrics or trends. Do not claim an idea will go viral. Recommend the best 3 and explain why. Wait for my topic selection."
+        },
+        {
+          "title": "2. Reference Transcript Analyst",
+          "text": "Analyse this transcript from a video I own or am authorised to use: [PASTE TRANSCRIPT]. Extract only the high-level storytelling structure: opening hook, problem, explanation/twist, proof/demo, and CTA. Note pacing and approximate section durations. Do not reproduce distinctive wording, jokes, examples, or the creator's personal style. Give me a fresh outline for my own topic: [TOPIC]."
+        },
+        {
+          "title": "3. Hinglish Script Writer",
+          "text": "Write an original 25–40 second Instagram Reel script for Keshav Tech Ai on [APPROVED TOPIC]. Language: natural spoken Hinglish. Structure: Hook (0–3 sec), Problem (3–8 sec), Twist/solution (8–20 sec), useful demo (20–30 sec), CTA (last 5 sec). Output voiceover, scene-by-scene visual direction, short on-screen text, and caption idea. Avoid unsupported claims, fake statistics and guaranteed results. Keep it original; do not imitate a specific creator."
+        },
+        {
+          "title": "4. Voiceover & Visual Producer",
+          "text": "Turn this approved script into a production plan for a 9:16, 1080x1920 Reel. Provide scene durations, voiceover lines, visual assets needed, animation direction, captions, transitions and sound effects. Use only original, generated, licensed or user-provided assets. Do not clone a real person's voice without explicit consent. Keep captions readable and inside safe margins. Return an asset checklist before rendering."
+        },
+        {
+          "title": "5. Caption & Sound Editor",
+          "text": "Prepare an edit decision list for this approved Reel. Specify word-by-word caption timing, emphasis words, transitions, sound effects, music ducking under voice, and final CTA. Use only audio with appropriate rights. Keep the pacing energetic but intelligible. Return timestamps and exact edit instructions for FFmpeg/Remotion."
+        },
+        {
+          "title": "6. Frame-by-frame QA Agent",
+          "text": "Inspect the rendered video from beginning to end, not just selected highlights. Check every scene and sample frames frequently enough to catch visual defects. Verify spelling, caption/voice sync, safe margins, text contrast, transitions, black/blank frames, audio clipping, voice/music balance, visual continuity, logo and CTA. Return timestamped issues with severity and suggested fixes. Never claim a check was performed if the frame/audio was not inspected. Video path: [FILE PATH]."
+        },
+        {
+          "title": "7. Human Approval & Publish Gate",
+          "text": "Prepare a review package with video preview, script, caption, hashtags, duration, asset/licensing notes and QA issues. Ask me to reply exactly APPROVE or CHANGES. If not explicitly approved, do not publish, schedule, or call any publishing integration. After approval, use only official platform APIs and confirmed permissions; otherwise provide manual upload instructions."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Master Claude Code setup prompt",
+      "items": [
+        {
+          "title": "Build the Reel Machine foundation",
+          "text": "In this project folder, build a modular AI-assisted Reel Creation workspace for Keshav Tech Ai. First inspect the existing files and environment; propose architecture and dependencies before installing anything. Create separate modules for research, shortlist, transcript analysis, script writing, voice/visual production, editing, frame/audio QA, approval gate and publishing handoff. Define JSON input/output contracts and save each run in a dated folder. Pipeline: research 24 ideas → recommend Top 3 → wait for human topic choice → analyse authorised reference transcript → create original script → wait for script approval → generate voice/visuals → edit and render with FFmpeg/Remotion or another confirmed tool → run QA → show preview → wait for explicit final APPROVE → provide manual upload or use an official permitted API. Never scrape private accounts, bypass platform restrictions, copy another creator's script, clone voices without consent, or use unlicensed assets. Keep API keys in environment variables and out of Git. Add dry-run mode, logs, retries, error handling, README and cost notes. Do not publish automatically. Start by reporting architecture, tools, installation steps, limitations and estimated costs; wait for my confirmation before system changes."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Important reality checks",
+      "text": "A polished demo is not proof that a fully autonomous system is already configured. 24 ideas, Top 3, 78%/98% style-match and '4 AM automatic start' are on-screen concepts/metrics in the Reel, not independently verified performance. Actual automation requires configured tools, model/API access, permissions, hardware, storage and testing. Instagram publishing should use official supported routes and explicit creator approval."
+    }
+  ]
+}
