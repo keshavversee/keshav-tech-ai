@@ -1,0 +1,113 @@
+{
+  "keyword": "DUET",
+  "slug": "duet",
+  "reel_id": "2026-12-14-claude-duet-proactive-assistant",
+  "date": "2026-12-14",
+  "title": "Claude Duet — Proactive AI Assistant: Email, Calendar & Workflow",
+  "subtitle": "Email intelligence, calendar awareness, context aur proactive task drafts ko samajhne ke liye official-feature guide aur practical prompts.",
+  "tags": [
+    "Claude Duet",
+    "Anthropic",
+    "AI Assistant",
+    "Email Intelligence",
+    "Calendar Awareness"
+  ],
+  "sections": [
+    {
+      "type": "note",
+      "title": "Video mein kya dikhaya gaya hai",
+      "text": "Video ke frames mein Claude Duet ko proactive AI assistant ke roop mein dikhaya gaya hai: connected email inbox se important messages identify karna, calendar commitments samajhna, email/calendar context ko combine karna, aur draft reply jaise next steps prepare karna. Closing message: 'Your AI. Your workflow. Less manual work.' Ye feature status ab official hai: Anthropic ke 10 December 2026 update ke mutabik Claude Duet research preview se bahar aa gaya hai."
+    },
+    {
+      "type": "tools",
+      "title": "Official resources",
+      "items": [
+        {
+          "name": "Claude Duet — official changelog",
+          "what": "Availability, supported plans/regions aur product behaviour ke latest official details.",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "price": "Pro, Max, Ultra and Team plans; regional exceptions apply"
+        },
+        {
+          "name": "Claude Duet — product article",
+          "what": "Email/calendar context, proactive work, drafts and user-control details.",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "price": "Plan and region availability applies"
+        },
+        {
+          "name": "Claude",
+          "what": "Official Claude product entry point.",
+          "url": "https://claude.com/",
+          "price": "Plan dependent"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Duet ke 3 concepts",
+      "items": [
+        {
+          "title": "1. Email Intelligence",
+          "text": "Connected inbox se relevant email aur pending work ko surface karne ka concept. User ko important mail ka summary, urgency aur possible next action samajhne mein help mil sakti hai."
+        },
+        {
+          "title": "2. Calendar Awareness",
+          "text": "Calendar events aur email context ko saath dekhkar upcoming commitments, scheduling conflicts aur preparation tasks identify karne ka concept."
+        },
+        {
+          "title": "3. It moves first",
+          "text": "User ke har baar prompt dene ka wait karne ke bajay, connected tools mein context dekhkar task draft/propose kar sakta hai. Important actions, jaise email send karna ya purchase, ke liye confirmation maanga ja sakta hai; scheduled tasks jaise cases mein behaviour alag ho sakta hai."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Availability & important notes",
+      "items": [
+        {
+          "title": "Plan access",
+          "text": "Official Dec 10, 2026 update ke mutabik Claude Duet Pro, Max, Ultra aur Team plans par available hai."
+        },
+        {
+          "title": "Regional availability",
+          "text": "Anthropic ne EEA, UK aur Switzerland ko current rollout exceptions bataya hai. Availability country/account ke hisaab se check karo."
+        },
+        {
+          "title": "Team rollout",
+          "text": "Official update ke mutabik Team plan par rollout December 17, 2026 se hai; organisation owners earlier enable ya disable rakh sakte hain."
+        },
+        {
+          "title": "Connected apps & permissions",
+          "text": "Email/calendar connectors ko user ko khud connect aur permissions review karni hoti hain. Sensitive inbox/calendar data ko access dene se pehle scope samjho."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Practical prompts to try with a connected assistant",
+      "items": [
+        {
+          "title": "1. Morning email brief",
+          "text": "Review the emails I have authorised you to access from the last 24 hours. Summarise only the important items, group them by urgency, identify deadlines and list suggested next actions. Do not send replies or archive anything. Include the email subject and sender so I can verify each item."
+        },
+        {
+          "title": "2. Calendar preparation",
+          "text": "Review my calendar for the next 7 days and identify meetings that may need preparation. For each one, list the time, attendees if visible, relevant context from connected emails I authorised, and a short preparation checklist. Do not change calendar events."
+        },
+        {
+          "title": "3. Draft, don't send",
+          "text": "Find the latest email thread about [PROJECT/CLIENT]. Summarise the context and draft a concise reply in my tone. Do not send it. Show the draft and ask me to approve or edit it first."
+        },
+        {
+          "title": "4. Email + calendar conflict check",
+          "text": "Compare my authorised email context with my calendar for the next 5 business days. Identify scheduling requests that conflict with existing events. Suggest possible time slots based on actual availability, but do not send invitations or modify my calendar."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Important clarification",
+      "text": "Claude Duet is an official Anthropic product as of the December 10, 2026 announcement, not just a concept. However, the exact interface shown in a Reel is illustrative; connected tools, permissions, plan and region determine what actions are available. Review actions before allowing messages, purchases or calendar changes."
+    }
+  ]
+}
