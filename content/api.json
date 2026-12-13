@@ -1,0 +1,122 @@
+{
+  "keyword": "API",
+  "slug": "api",
+  "reel_id": "2026-12-14-api-anything-no-api-workaround",
+  "date": "2026-12-14",
+  "title": "API Anything — Website ko AI Agent ke liye API banao",
+  "subtitle": "Learn → Call → Repair workflow, Claude Code/Cursor/Codex setup aur reusable API prompts.",
+  "tags": [
+    "API Anything",
+    "MCP",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Browser Automation"
+  ],
+  "sections": [
+    {
+      "type": "note",
+      "title": "Video ka core idea",
+      "text": "Video mein 'No API? No problem!' concept dikhaya gaya hai. Traditional browser automation page ko baar-baar load/click/extract karti hai. API Anything website ke frontend traffic se operation learn karta hai, phir us operation ko JSON/CLI/MCP se call kar sakta hai. Jab website badalti hai to operation ko re-learn/repair karne ka workflow hai. Ye har website ke liye universal ya guaranteed API nahi banata."
+    },
+    {
+      "type": "tools",
+      "title": "Tools & official links",
+      "items": [
+        {
+          "name": "API Anything GitHub",
+          "what": "Website operations ko agents ke liye reusable API calls mein convert karne wala open-source project.",
+          "url": "https://github.com/goodnight000/api-anything",
+          "price": "MIT license; check repository for current requirements"
+        },
+        {
+          "name": "Node.js",
+          "what": "CLI quick start ke liye Node 22.13+ required hai (repo README ke mutabik).",
+          "url": "https://nodejs.org/",
+          "price": "Free"
+        },
+        {
+          "name": "Claude Code",
+          "what": "MCP server aur skill ko connect karne ke liye supported agent client.",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+          "price": "Plan/usage limits apply"
+        },
+        {
+          "name": "Cursor",
+          "what": "API Anything setup ke supported coding-agent clients mein se ek.",
+          "url": "https://www.cursor.com/",
+          "price": "Plan/usage limits apply"
+        },
+        {
+          "name": "Codex",
+          "what": "API Anything setup ke supported coding-agent clients mein se ek.",
+          "url": "https://openai.com/codex/",
+          "price": "Plan/usage limits apply"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "3-step workflow: Learn → Call → Repair",
+      "items": [
+        {
+          "title": "1. Learn",
+          "text": "Agar required operation catalog mein nahi hai, page URL template aur example inputs ke saath site learn karni hoti hai. Learning flow browser/Chromium use kar sakta hai. Do examples se variable parts identify hote hain aur teesre input se operation verify hota hai."
+        },
+        {
+          "title": "2. Call",
+          "text": "Learned operation ko CLI, MCP, TypeScript ya Python client se call karo. Supported cases mein request plain HTTP se ho sakti hai; fallback tiers browser context use kar sakte hain. Output JSON hota hai aur --fields se required fields choose kar sakte ho."
+        },
+        {
+          "title": "3. Repair",
+          "text": "Website badal jaye aur operation fail ho, to error/next step dekho, operation re-learn ya repair karo aur successful replay ke baad hi save karo. Har failure automatic fix nahi hota."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Quick start",
+      "items": [
+        {
+          "title": "Requirements",
+          "text": "Node.js 22.13 ya newer install karo. Quick-start read call ko account, browser ya API key ki zaroorat nahi hoti (specific operation par depend karega)."
+        },
+        {
+          "title": "First CLI call",
+          "text": "Terminal mein run karo: npx -y api-anything call hacker-news search query=sqlite --fields title,url --max-tier 1"
+        },
+        {
+          "title": "Agent setup",
+          "text": "Terminal mein npx -y api-anything setup run karo. Client select karo (Claude Code, Codex, Cursor etc.), setup complete hone ke baad client restart karo aur ek read-only query se test karo."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "1. Learn a new site",
+          "text": "I want to learn a read-only operation for a website I am authorised to access. Use API Anything's learn_site flow. First inspect the page and propose the URL template and variable inputs. Use two example values to learn and a third to verify. Do not submit forms, purchase, send messages, or change account data. Explain any browser/login requirement before proceeding. Site URL: [URL]. Inputs: [EXAMPLE 1], [EXAMPLE 2], verification: [EXAMPLE 3]."
+        },
+        {
+          "title": "2. Call an existing operation",
+          "text": "Use API Anything to search Hacker News for 'sqlite' and return only title and URL for up to five results. Use the CLI command: npx -y api-anything call hacker-news search query=sqlite --fields title,url --max-tier 1. Run it once. If it fails, report the returned reason and nextCall instead of inventing results or retrying blindly."
+        },
+        {
+          "title": "3. Repair a broken operation",
+          "text": "This API Anything operation stopped working: [SITE/OPERATION]. Inspect the failure class, reason and nextCall. Check whether the website changed. Propose a read-only re-learn using two examples and one verification input. Do not overwrite the working operation until the new operation replays successfully. Explain any site terms or access limitations."
+        },
+        {
+          "title": "4. Python integration",
+          "text": "Show me how to call this API Anything operation from a small Python script: [SITE/OPERATION]. Use the official Python client instructions from the repository. Keep credentials out of source code, request only required fields, set reasonable timeouts, handle blocked/rate-limited/error results, and include a dry-run/read-only example first."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Safety & limitations",
+      "text": "API Anything knows only operations that are bundled or learned; it does not create a universal API for every site. Some calls may use browser fallback, login sessions, or be blocked by site protections. No CAPTCHA solving. Respect website terms and rate limits. Signed-in sessions and write actions need extra care; writes are guarded/off by default in the project. Start with read-only operations and never expose cookies, tokens or passwords."
+    }
+  ]
+}
