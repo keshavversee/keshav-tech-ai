@@ -1,0 +1,56 @@
+{
+  "keyword": "ULTRA",
+  "reel_id": "2026-12-16-1300-claude-ultra-free",
+  "date": "2026-12-16",
+  "title": "Claude Ultra 6 mahine free: kisko milega (official)",
+  "subtitle": "Anthropic ka Claude for Open Source program. Sabke liye nahi.",
+  "tags": [
+    "claude",
+    "opensource",
+    "github"
+  ],
+  "sections": [
+    {
+      "type": "links",
+      "title": "Official page",
+      "items": [
+        {
+          "name": "Claude for Open Source (apply)",
+          "url": "https://claude.com/contact-sales/claude-for-oss",
+          "what": "Official page (claude.com)"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Inme se koi ek ho to apply karo",
+      "items": [
+        {
+          "title": "Maintainer",
+          "text": "Packages jin pe 500+ repos ya 100+ packages depend karte hain, ya 2,00,000+ combined monthly downloads (npm, PyPI, crates.io...)."
+        },
+        {
+          "title": "Core contributor",
+          "text": "CPython, Rust, Node.js TSC, Apache PMC, CNCF, Kubernetes, Linux kernel, Django, Rails jaise project ke listed committer/maintainer."
+        },
+        {
+          "title": "Active contributor",
+          "text": "Pichhle 12 mahine mein doosron ki repos mein 100+ merged PRs."
+        },
+        {
+          "title": "Community builder",
+          "text": "Tumhari kisi repo mein pichhle 12 mahine mein 20+ external contributors ke merged PRs."
+        },
+        {
+          "title": "Critical infra",
+          "text": "Koi repo jiska OpenSSF criticality score 0.4 ya zyada ho."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "6 mahine baad free subscription khatam; pehle paid the to wahi plan wapas, warna free plan. \"Sabko free\" wale links/forms *scam* ho sakte hain, sirf claude.com se apply karo. (Checked 2026-12-15)"
+    }
+  ],
+  "slug": "ultra"
+}

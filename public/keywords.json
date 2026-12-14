@@ -18,6 +18,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/feynman",
       "title": "Koi topic samajh nahi aa raha? Feynman technique + AI"
     },
+    "INSTA": {
+      "url": "https://keshav-tech-ai.vercel.app/r/insta",
+      "title": "Claude ko Instagram se connect karo (Metricool, free plan)"
+    },
     "INTERVIEW": {
       "url": "https://keshav-tech-ai.vercel.app/r/interview",
       "title": "AI se mock interview: free practice, score ke saath"
@@ -25,6 +29,10 @@
     "LENS": {
       "url": "https://keshav-tech-ai.vercel.app/r/lens",
       "title": "Photo se text copy karo, 2 second mein"
+    },
+    "LIMIT": {
+      "url": "https://keshav-tech-ai.vercel.app/r/limit",
+      "title": "Claude ki limit jaldi khatam? 5 official tips"
     },
     "MEMORY": {
       "url": "https://keshav-tech-ai.vercel.app/r/memory",
@@ -54,33 +62,13 @@
       "url": "https://keshav-tech-ai.vercel.app/r/setup",
       "title": "Part 2: Claude se reels banane ka setup, 5 steps"
     },
+    "ULTRA": {
+      "url": "https://keshav-tech-ai.vercel.app/r/ultra",
+      "title": "Claude Ultra 6 mahine free: kisko milega (official)"
+    },
     "WEBSITE": {
       "url": "https://keshav-tech-ai.vercel.app/r/website",
       "title": "Claude se portfolio website, 3 aasan steps"
-    },
-    "AGENT": {
-      "url": "https://keshav-tech-ai.vercel.app/r/agent",
-      "title": "6 AI Agents se automated Reel Creation Setup"
-    },
-    "CLAUDE": {
-      "url": "https://keshav-tech-ai.vercel.app/r/claude",
-      "title": "Claude AI Phone se Kaise Use Karein — 5 Practical Tricks"
-    },
-    "MACHINE": {
-      "url": "https://keshav-tech-ai.vercel.app/r/machine",
-      "title": "AI Reel Creation Machine — Claude Code Workflow, Tools & Prompts"
-    },
-    "API": {
-      "url": "https://keshav-tech-ai.vercel.app/r/api",
-      "title": "API Anything — Website ko AI Agent ke liye API banao"
-    },
-    "DUET": {
-      "url": "https://keshav-tech-ai.vercel.app/r/duet",
-      "title": "Claude Duet — Proactive AI Assistant: Email, Calendar & Workflow"
-    },
-    "CODE": {
-      "url": "https://keshav-tech-ai.vercel.app/r/code",
-      "title": "Screenshot to Code — Website UI ko HTML/Tailwind mein Convert Karo"
     }
   }
 }

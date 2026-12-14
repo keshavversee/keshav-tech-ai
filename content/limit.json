@@ -1,0 +1,57 @@
+{
+  "keyword": "LIMIT",
+  "reel_id": "2026-12-16-1830-claude-limit-tips",
+  "date": "2026-12-16",
+  "title": "Claude ki limit jaldi khatam? 5 official tips",
+  "subtitle": "Claude help center ki usage limit best practices, Hinglish mein.",
+  "tags": [
+    "claude",
+    "tips",
+    "limits"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "5 tips",
+      "items": [
+        {
+          "title": "Naya topic = nayi chat",
+          "text": "Lambi chat mein har message poora context dobara padhta hai, isliye zyada limit khaata hai."
+        },
+        {
+          "title": "Projects use karo",
+          "text": "Baar-baar wali files Project mein daalo; wo cache hoti hain aur dobara use pe kam count hoti hain (lambe break ke baad cache expire hota hai)."
+        },
+        {
+          "title": "Ek message, saare sawal",
+          "text": "Related kaam ek hi message mein do, saaf instructions ke saath."
+        },
+        {
+          "title": "Kam effort, faltu connectors off",
+          "text": "Simple kaam pe lower effort chuno; jo connectors/tools is chat mein nahi chahiye unhe off karo."
+        },
+        {
+          "title": "Usage dekhte raho",
+          "text": "Settings → Usage mein 5-ghante wali session aur weekly limit ke bars dikhte hain."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "title": "Official source",
+      "items": [
+        {
+          "name": "Usage limit best practices",
+          "url": "https://support.claude.com/en/articles/9797557-usage-limit-best-practices",
+          "what": "Official page (claude.com)"
+        },
+        {
+          "name": "How do usage and length limits work?",
+          "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+          "what": "Official page (claude.com)"
+        }
+      ]
+    }
+  ],
+  "slug": "limit"
+}

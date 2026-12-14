@@ -1,0 +1,77 @@
+{
+  "keyword": "INSTA",
+  "reel_id": "2026-12-16-0900-claude-instagram",
+  "date": "2026-12-16",
+  "title": "Claude ko Instagram se connect karo (Metricool, free plan)",
+  "subtitle": "Analytics, caption aur best-time scheduling, seedha Claude chat se.",
+  "tags": [
+    "claude",
+    "instagram",
+    "automation"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Kya chahiye",
+      "items": [
+        {
+          "name": "Claude",
+          "what": "Connectors wala Claude app/web",
+          "url": "https://claude.ai/",
+          "price": "Free plan bhi"
+        },
+        {
+          "name": "Metricool",
+          "what": "Instagram scheduling + analytics, MCP connector",
+          "url": "https://metricool.com/",
+          "price": "Free plan (limits ke saath; MCP free plan pe bhi chalta hai)"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "4 steps",
+      "items": [
+        {
+          "title": "Metricool account",
+          "text": "metricool.com pe free account banao, apna Instagram Business/Creator account connect karo."
+        },
+        {
+          "title": "Claude Connectors",
+          "text": "Claude mein Customize → Connectors → \"Metricool\" search karo (ya Claude Directory mein)."
+        },
+        {
+          "title": "Grant Access",
+          "text": "Connect dabao, Metricool login karo, brand chuno aur Grant Access do."
+        },
+        {
+          "title": "Test",
+          "text": "Claude ko bolo: \"Check my connected Metricool accounts and show me my latest Instagram performance metrics.\""
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "Top reels",
+          "text": "Pichhle 30 din ki meri top 3 reels (reach ke hisaab se) batao aur unme common kya tha."
+        },
+        {
+          "title": "Schedule",
+          "text": "Is caption ko Instagram ke liye line breaks aur 5 hashtags ke saath theek karo, aur kal mere best time pe schedule karo."
+        },
+        {
+          "title": "Gaps",
+          "text": "Agle hafte ke calendar mein kahan gap hai jahan koi reel scheduled nahi?"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Post/schedule se pehle Claude tumse *confirm* karega. Meta ka official Instagram connector abhi nahi hai; ye third-party (Metricool) hai. Source: metricool.com/connect-claude-to-instagram"
+    }
+  ],
+  "slug": "insta"
+}
