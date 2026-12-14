@@ -1,0 +1,73 @@
+{
+  "keyword": "INTERVIEW",
+  "reel_id": "2026-12-15-1300-mock-interview",
+  "date": "2026-12-15",
+  "title": "AI se mock interview: free practice, score ke saath",
+  "subtitle": "Ek prompt, voice mode on, har answer ko 10 mein se number.",
+  "tags": [
+    "jobs",
+    "interview",
+    "prompts"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Kahan practice karein (free plans)",
+      "items": [
+        {
+          "name": "ChatGPT",
+          "what": "Voice mode se bol ke jawab do",
+          "url": "https://chatgpt.com/",
+          "price": "Free plan, limits ke saath"
+        },
+        {
+          "name": "Gemini",
+          "what": "Gemini Live se bol ke practice",
+          "url": "https://gemini.google.com/",
+          "price": "Free plan, limits ke saath"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "3 aasan steps",
+      "items": [
+        {
+          "title": "Prompt daalo",
+          "text": "ChatGPT ya Gemini kholo, neeche wala Interviewer prompt apne role ke saath bhejo."
+        },
+        {
+          "title": "Voice mode on",
+          "text": "Mic/voice icon dabao aur bol ke jawab do, asli interview ki tarah."
+        },
+        {
+          "title": "Score dekho",
+          "text": "Har answer ke score aur better answer se seekho, 5 round tak repeat karo."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "1. Interviewer prompt",
+          "text": "Tum ek HR interviewer ho jo [role, jaise: Python fresher / sales executive] ke liye interview le rahe ho. Ek baar mein sirf ek sawal poocho. Mera jawab aane ke baad use 10 mein se score do, 1 line mein kya kami thi batao, aur ek better sample answer do. Phir agla sawal. Total 8 sawal, mix of HR aur technical."
+        },
+        {
+          "title": "2. Resume ke hisaab se",
+          "text": "(Resume PDF attach karke) Mere resume ke projects aur skills se sawal poocho, jaise asli interviewer poochega."
+        },
+        {
+          "title": "3. Final report",
+          "text": "Interview khatam. Mera average score, 3 strong points, 3 weak points aur kal tak practice karne ke liye 5 sawal do."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Resume upload se pehle phone number aur address hata sakte ho. AI ke sample answers ko apne shabdon mein bolna, rattna mat."
+    }
+  ],
+  "slug": "interview"
+}

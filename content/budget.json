@@ -1,0 +1,73 @@
+{
+  "keyword": "BUDGET",
+  "reel_id": "2026-12-15-1830-kharcha-tracker",
+  "date": "2026-12-15",
+  "title": "Paisa kahan ja raha hai? AI se kharcha analysis",
+  "subtitle": "Bank statement PDF + 2 prompts = faltu kharche aur bachat plan.",
+  "tags": [
+    "money",
+    "budget",
+    "prompts"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Kahan upload karein (free plans)",
+      "items": [
+        {
+          "name": "Gemini",
+          "what": "PDF/screenshot upload",
+          "url": "https://gemini.google.com/",
+          "price": "Free plan, limits ke saath"
+        },
+        {
+          "name": "ChatGPT",
+          "what": "PDF attach (paperclip)",
+          "url": "https://chatgpt.com/",
+          "price": "Free plan, limits ke saath"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "3 aasan steps",
+      "items": [
+        {
+          "title": "Statement download",
+          "text": "Bank app → Statement → last 1 month → PDF download."
+        },
+        {
+          "title": "Privacy",
+          "text": "Account number, naam aur address chhupa do."
+        },
+        {
+          "title": "Upload + prompt",
+          "text": "Gemini ya ChatGPT mein PDF upload karke neeche wale prompts bhejo."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "1. Kharche baanto",
+          "text": "Ye mera last month ka bank statement hai. Har kharche ko category mein baanto (Food, Travel, Shopping, Bills, Subscriptions, Others), har category ka total aur % ek table mein do."
+        },
+        {
+          "title": "2. Faltu kharche",
+          "text": "Top 3 faltu ya repeat kharche batao jo main kam kar sakta hoon, aur har ek se kitna bachega."
+        },
+        {
+          "title": "3. Bachat plan",
+          "text": "Meri income ₹[amount] hai. Har mahine ₹2,000 bachane ka simple plan do, week-wise limit ke saath."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Privacy: upload se pehle account number, naam aur address *chhupa* do (PDF editor ya screenshot crop). Password ya OTP kabhi kisi AI ko mat do."
+    }
+  ],
+  "slug": "budget"
+}

@@ -2,6 +2,10 @@
   "site": "https://keshav-tech-ai.vercel.app",
   "hub": "https://keshav-tech-ai.vercel.app/resources",
   "keywords": {
+    "BUDGET": {
+      "url": "https://keshav-tech-ai.vercel.app/r/budget",
+      "title": "Paisa kahan ja raha hai? AI se kharcha analysis"
+    },
     "EDITOR": {
       "url": "https://keshav-tech-ai.vercel.app/r/editor",
       "title": "Claude ko free video editor banao"
@@ -14,6 +18,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/feynman",
       "title": "Koi topic samajh nahi aa raha? Feynman technique + AI"
     },
+    "INTERVIEW": {
+      "url": "https://keshav-tech-ai.vercel.app/r/interview",
+      "title": "AI se mock interview: free practice, score ke saath"
+    },
     "LENS": {
       "url": "https://keshav-tech-ai.vercel.app/r/lens",
       "title": "Photo se text copy karo, 2 second mein"
@@ -25,6 +33,10 @@
     "NOTES": {
       "url": "https://keshav-tech-ai.vercel.app/r/notes",
       "title": "200 page PDF? AI se notes aur quiz 1 minute mein"
+    },
+    "PODCAST": {
+      "url": "https://keshav-tech-ai.vercel.app/r/podcast",
+      "title": "Notes ko Hindi podcast banao, free (NotebookLM)"
     },
     "PROMPT": {
       "url": "https://keshav-tech-ai.vercel.app/r/prompt",

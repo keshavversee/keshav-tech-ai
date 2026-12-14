@@ -1,0 +1,53 @@
+{
+  "keyword": "PODCAST",
+  "reel_id": "2026-12-15-0900-notes-podcast",
+  "date": "2026-12-15",
+  "title": "Notes ko Hindi podcast banao, free (NotebookLM)",
+  "subtitle": "PDF upload karo, language Hindi, Audio Overview generate. Bus mein suno.",
+  "tags": [
+    "study",
+    "notebooklm",
+    "audio"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Tool (free)",
+      "items": [
+        {
+          "name": "NotebookLM",
+          "what": "Google ka free tool: notes se podcast, quiz, mind map",
+          "url": "https://notebooklm.google.com/",
+          "price": "Free, Google account se"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "3 aasan steps",
+      "items": [
+        {
+          "title": "Notebook banao",
+          "text": "notebooklm.google.com → Create new notebook → apne notes ka PDF / Google Doc / YouTube link add karo."
+        },
+        {
+          "title": "Hindi chuno",
+          "text": "Settings (gear icon) → Output Language → Hindi. Isse podcast aur chat dono Hindi mein aayenge."
+        },
+        {
+          "title": "Audio Overview",
+          "text": "Studio panel mein Audio Overview → Customize mein likho: \"Exam ke liye important points pe focus karo, examples ke saath, simple Hindi mein\" → Generate."
+        },
+        {
+          "title": "Bonus: quiz",
+          "text": "Chat mein likho: \"Is source se 10 MCQ banao, answers end mein do.\""
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Podcast banne mein kuch minute lagte hain. AI galti kar sakta hai: formulas aur numbers book se *check* karo."
+    }
+  ],
+  "slug": "podcast"
+}
