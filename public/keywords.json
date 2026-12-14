@@ -2,9 +2,29 @@
   "site": "https://keshav-tech-ai.vercel.app",
   "hub": "https://keshav-tech-ai.vercel.app/resources",
   "keywords": {
+    "AGENT": {
+      "url": "https://keshav-tech-ai.vercel.app/r/agent",
+      "title": "6 AI Agents se automated Reel Creation Setup"
+    },
+    "API": {
+      "url": "https://keshav-tech-ai.vercel.app/r/api",
+      "title": "API Anything — Website ko AI Agent ke liye API banao"
+    },
     "BUDGET": {
       "url": "https://keshav-tech-ai.vercel.app/r/budget",
       "title": "Paisa kahan ja raha hai? AI se kharcha analysis"
+    },
+    "CLAUDE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/claude",
+      "title": "Claude AI Phone se Kaise Use Karein — 5 Practical Tricks"
+    },
+    "CODE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/code",
+      "title": "Screenshot to Code — Website UI ko HTML/Tailwind mein Convert Karo"
+    },
+    "DUET": {
+      "url": "https://keshav-tech-ai.vercel.app/r/duet",
+      "title": "Claude Duet — Proactive AI Assistant: Email, Calendar & Workflow"
     },
     "EDITOR": {
       "url": "https://keshav-tech-ai.vercel.app/r/editor",
@@ -33,6 +53,10 @@
     "LIMIT": {
       "url": "https://keshav-tech-ai.vercel.app/r/limit",
       "title": "Claude ki limit jaldi khatam? 5 official tips"
+    },
+    "MACHINE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/machine",
+      "title": "AI Reel Creation Machine — Claude Code Workflow, Tools & Prompts"
     },
     "MEMORY": {
       "url": "https://keshav-tech-ai.vercel.app/r/memory",
