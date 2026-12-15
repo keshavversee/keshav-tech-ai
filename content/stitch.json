@@ -1,0 +1,59 @@
+{
+  "keyword": "STITCH",
+  "reel_id": "stitch-ui",
+  "date": "2026-12-19",
+  "title": "Google Stitch: ek prompt se app UI design",
+  "subtitle": "Multiple screens, chat se edit, aage Figma/code.",
+  "tags": [
+    "design",
+    "ui",
+    "google"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Tool",
+      "items": [
+        {
+          "name": "Google Stitch",
+          "what": "Prompt se UI screens",
+          "url": "https://stitch.withgoogle.com/",
+          "price": "Free (Google account)"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "Prompt do",
+          "text": "Website/app ka description likho (neeche prompt)."
+        },
+        {
+          "title": "Screens dekho",
+          "text": "AI kai screens design karta hai."
+        },
+        {
+          "title": "Chat se edit",
+          "text": "\"Orange accent\", \"cart page jodo\" jaise changes bolo."
+        },
+        {
+          "title": "Export",
+          "text": "Design ko Figma ya code mein le jao."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "Tested prompt",
+          "text": "Design a premium modern e-commerce website for a tech accessories brand: homepage, product listing, product details and shopping cart. Dark UI with orange accents, modern typography, product cards, responsive layouts."
+        }
+      ]
+    }
+  ],
+  "slug": "stitch"
+}

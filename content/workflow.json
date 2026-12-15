@@ -1,0 +1,63 @@
+{
+  "keyword": "WORKFLOW",
+  "reel_id": "comfyui-workflow",
+  "date": "2026-12-21",
+  "title": "ComfyUI: ek baar workflow, baar-baar reuse",
+  "subtitle": "Open-source visual AI engine: nodes, save, API. Beginner guide.",
+  "tags": [
+    "comfyui",
+    "image",
+    "opensource"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Tool",
+      "items": [
+        {
+          "name": "ComfyUI",
+          "what": "Node-based open-source AI image/video engine",
+          "url": "https://www.comfy.org/",
+          "price": "Free, open-source"
+        },
+        {
+          "name": "ComfyUI GitHub",
+          "what": "Code, install guide",
+          "url": "https://github.com/comfyanonymous/ComfyUI",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "Install",
+          "text": "comfy.org se desktop app (ya GitHub se) install karo. Achha GPU ho to tez chalta hai."
+        },
+        {
+          "title": "Default workflow",
+          "text": "Load Checkpoint → Prompt → KSampler → Save Image: yahi basic chain hai."
+        },
+        {
+          "title": "Model daalo",
+          "text": "Checkpoint model ko models/checkpoints folder mein rakho."
+        },
+        {
+          "title": "Save + reuse",
+          "text": "Workflow ko JSON mein save karo; dobara drag-drop karke load."
+        },
+        {
+          "title": "API",
+          "text": "Developers ComfyUI ki API se apne apps/pipelines mein use kar sakte hain."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Models download karte waqt license padh lo (kuch commercial use allow nahi karte)."
+    }
+  ],
+  "slug": "workflow"
+}

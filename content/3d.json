@@ -1,0 +1,65 @@
+{
+  "keyword": "3D",
+  "reel_id": "claude-3d-animation",
+  "date": "2026-12-20",
+  "title": "Claude se 1 HTML file mein 3D animation",
+  "subtitle": "Three.js prompt, artifact preview, download.",
+  "tags": [
+    "claude",
+    "3d",
+    "threejs"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Tool",
+      "items": [
+        {
+          "name": "Claude",
+          "what": "Artifacts mein HTML/JS preview",
+          "url": "https://claude.ai/",
+          "price": "Free plan bhi"
+        },
+        {
+          "name": "Three.js",
+          "what": "Browser 3D library",
+          "url": "https://threejs.org/",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "Prompt",
+          "text": "Neeche wala prompt Claude mein do."
+        },
+        {
+          "title": "Preview",
+          "text": "Artifact mein mouse se ghumao."
+        },
+        {
+          "title": "Changes",
+          "text": "\"Stars daalo, speed slider do\" jaise bolo."
+        },
+        {
+          "title": "Download",
+          "text": "HTML file download karke kisi bhi browser mein kholo."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "3D solar system",
+          "text": "Three.js se ek single HTML file mein 3D solar system banao: sun aur 8 planets apni orbit mein, mouse se rotate/zoom, background mein stars, ek speed slider. Sab ek file mein, CDN se Three.js."
+        }
+      ]
+    }
+  ],
+  "slug": "3d"
+}

@@ -1,0 +1,58 @@
+{
+  "keyword": "MINDMAP",
+  "reel_id": "notebooklm-mindmap",
+  "date": "2026-12-21",
+  "title": "NotebookLM: poora chapter ek mind map mein",
+  "subtitle": "Upload, Mind Map, branch click, download.",
+  "tags": [
+    "notebooklm",
+    "study"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Tool",
+      "items": [
+        {
+          "name": "NotebookLM",
+          "what": "Notes se mind map, podcast, quiz",
+          "url": "https://notebooklm.google.com/",
+          "price": "Free (Google account)"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "Upload",
+          "text": "New notebook → notes/PDF add karo."
+        },
+        {
+          "title": "Mind Map",
+          "text": "Mind Map button dabao."
+        },
+        {
+          "title": "Branch click",
+          "text": "Kisi branch pe click → chat mein uski explanation."
+        },
+        {
+          "title": "Download",
+          "text": "Mind map image download karke revision."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "Revision prompt",
+          "text": "Is source se exam ke liye sabse important 10 points aur 5 likely sawal do."
+        }
+      ]
+    }
+  ],
+  "slug": "mindmap"
+}

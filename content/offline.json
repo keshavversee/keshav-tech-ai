@@ -1,0 +1,63 @@
+{
+  "keyword": "OFFLINE",
+  "reel_id": "ollama-offline-ai",
+  "date": "2026-12-20",
+  "title": "Laptop pe apna AI, free aur offline (Ollama)",
+  "subtitle": "Install, model chalao, net band karke chat.",
+  "tags": [
+    "ollama",
+    "offline",
+    "privacy"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Tool",
+      "items": [
+        {
+          "name": "Ollama",
+          "what": "Local AI models chalane ka free tool",
+          "url": "https://ollama.com/",
+          "price": "Free, open-source"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "Install",
+          "text": "ollama.com/download se Windows/Mac/Linux installer."
+        },
+        {
+          "title": "Model chalao",
+          "text": "Terminal: ollama run llama3.2 (pehli baar download hoga)."
+        },
+        {
+          "title": "Offline chat",
+          "text": "Download ke baad internet ke bina chalta hai, data laptop pe rehta hai."
+        },
+        {
+          "title": "RAM dekho",
+          "text": "8GB RAM: 3B-7B models. 16GB+: bade models. Bada model = zyada RAM."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "Pehla sawal",
+          "text": "Mere in notes ka 5 point summary do aur 3 MCQ banao: [notes paste]"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Local models online AI jitne smart nahi hote; simple kaam, privacy aur offline ke liye best."
+    }
+  ],
+  "slug": "offline"
+}

@@ -1,0 +1,61 @@
+{
+  "keyword": "ASTRA",
+  "reel_id": "gpt-astra-news",
+  "date": "2026-12-16",
+  "title": "GPT-6.3 Astra: kya naya hai (11 Dec 2026)",
+  "subtitle": "OpenAI ka flagship model: 3x usage, audio/video, persistent mode.",
+  "tags": [
+    "openai",
+    "chatgpt",
+    "news"
+  ],
+  "sections": [
+    {
+      "type": "links",
+      "title": "Official links",
+      "items": [
+        {
+          "name": "OpenAI announcement",
+          "what": "Introducing GPT-6.3 Astra",
+          "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+        },
+        {
+          "name": "ChatGPT release notes",
+          "what": "Official changelog",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "Kisko mila",
+          "text": "ChatGPT Plus, Pro, Business, Edu, Enterprise; Codex mein bhi. Free plan pe abhi nahi."
+        },
+        {
+          "title": "3x usage",
+          "text": "Plus/Pro/Business ko GPT-6.2 Astra se 3 guna usage."
+        },
+        {
+          "title": "Audio + video",
+          "text": "Pehla Astra jo motion aur sound seedha samajhta hai."
+        },
+        {
+          "title": "Persistent mode",
+          "text": "Codex + Responses API: mushkil kaam pe ek din se zyada khud kaam."
+        },
+        {
+          "title": "API",
+          "text": "Model name gpt-6.3-astra, pricing 6.2 jaisi."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Numbers OpenAI ke apne hain. Source: OpenAI developer community announcement + ChatGPT release notes."
+    }
+  ],
+  "slug": "astra"
+}

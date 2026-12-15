@@ -1,0 +1,54 @@
+{
+  "keyword": "PROMPTS",
+  "reel_id": "prompt-shortcuts",
+  "date": "2026-12-19",
+  "title": "6 prompt shortcuts jo har student ko pata hone chahiye",
+  "subtitle": "ChatGPT, Gemini, Claude: sabme chalte hain.",
+  "tags": [
+    "prompts",
+    "study"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "TL;DR do",
+          "text": "Lambe jawab ki 3 line summary."
+        },
+        {
+          "title": "10 saal ke bachche ki tarah",
+          "text": "Mushkil topic simple bhasha mein."
+        },
+        {
+          "title": "Step by step",
+          "text": "Maths/coding mein har step alag."
+        },
+        {
+          "title": "Table mein do",
+          "text": "Comparison ek nazar mein."
+        },
+        {
+          "title": "Role do",
+          "text": "\"Tum ek ___ ho\" se expert jaisa jawab."
+        },
+        {
+          "title": "Pehle sawal poocho",
+          "text": "\"Jawab se pehle mujhse 3 sawal poocho\" = personalised jawab."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "Combo prompt",
+          "text": "Tum ek experienced teacher ho. Jawab dene se pehle mujhse 3 sawal poocho. Phir [topic] ko 10 saal ke bachche ki tarah, step by step samjhao, end mein ek table aur TL;DR do."
+        }
+      ]
+    }
+  ],
+  "slug": "prompts"
+}

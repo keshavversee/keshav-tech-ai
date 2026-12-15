@@ -25,7 +25,7 @@ for (const f of fs.existsSync(srcDir) ? fs.readdirSync(srcDir) : []) {
 }
 const kw = {};
 for (const fb of Object.values(all)) {
-  if (!/^[A-Z0-9]{3,15}$/.test(fb.keyword)) throw new Error("bad keyword " + fb.keyword);
+  if (!/^[A-Z0-9]{2,15}$/.test(fb.keyword)) throw new Error("bad keyword " + fb.keyword);
   fb.slug = fb.slug || fb.keyword.toLowerCase();
   fs.writeFileSync(path.join(out, fb.slug + ".json"), JSON.stringify(fb, null, 2));
   kw[fb.keyword] = { url: `${SITE}/r/${fb.slug}`, title: fb.title };

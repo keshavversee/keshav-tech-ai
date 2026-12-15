@@ -2,6 +2,10 @@
   "site": "https://keshav-tech-ai.vercel.app",
   "hub": "https://keshav-tech-ai.vercel.app/resources",
   "keywords": {
+    "3D": {
+      "url": "https://keshav-tech-ai.vercel.app/r/3d",
+      "title": "Claude se 1 HTML file mein 3D animation"
+    },
     "AGENT": {
       "url": "https://keshav-tech-ai.vercel.app/r/agent",
       "title": "6 AI Agents se automated Reel Creation Setup"
@@ -9,6 +13,14 @@
     "API": {
       "url": "https://keshav-tech-ai.vercel.app/r/api",
       "title": "API Anything — Website ko AI Agent ke liye API banao"
+    },
+    "APP": {
+      "url": "https://keshav-tech-ai.vercel.app/r/app",
+      "title": "1 prompt = full-stack app (Google AI Studio Build)"
+    },
+    "ASTRA": {
+      "url": "https://keshav-tech-ai.vercel.app/r/astra",
+      "title": "GPT-6.3 Astra: kya naya hai (11 Dec 2026)"
     },
     "BUDGET": {
       "url": "https://keshav-tech-ai.vercel.app/r/budget",
@@ -62,9 +74,17 @@
       "url": "https://keshav-tech-ai.vercel.app/r/memory",
       "title": "AI ko sab yaad kaise rehta hai? Context window"
     },
+    "MINDMAP": {
+      "url": "https://keshav-tech-ai.vercel.app/r/mindmap",
+      "title": "NotebookLM: poora chapter ek mind map mein"
+    },
     "NOTES": {
       "url": "https://keshav-tech-ai.vercel.app/r/notes",
       "title": "200 page PDF? AI se notes aur quiz 1 minute mein"
+    },
+    "OFFLINE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/offline",
+      "title": "Laptop pe apna AI, free aur offline (Ollama)"
     },
     "PODCAST": {
       "url": "https://keshav-tech-ai.vercel.app/r/podcast",
@@ -73,6 +93,10 @@
     "PROMPT": {
       "url": "https://keshav-tech-ai.vercel.app/r/prompt",
       "title": "ChatGPT se 10x better answer: 4-step prompt formula"
+    },
+    "PROMPTS": {
+      "url": "https://keshav-tech-ai.vercel.app/r/prompts",
+      "title": "6 prompt shortcuts jo har student ko pata hone chahiye"
     },
     "REEL": {
       "url": "https://keshav-tech-ai.vercel.app/r/reel",
@@ -86,6 +110,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/setup",
       "title": "Part 2: Claude se reels banane ka setup, 5 steps"
     },
+    "STITCH": {
+      "url": "https://keshav-tech-ai.vercel.app/r/stitch",
+      "title": "Google Stitch: ek prompt se app UI design"
+    },
     "ULTRA": {
       "url": "https://keshav-tech-ai.vercel.app/r/ultra",
       "title": "Claude Ultra 6 mahine free: kisko milega (official)"
@@ -93,6 +121,10 @@
     "WEBSITE": {
       "url": "https://keshav-tech-ai.vercel.app/r/website",
       "title": "Claude se portfolio website, 3 aasan steps"
+    },
+    "WORKFLOW": {
+      "url": "https://keshav-tech-ai.vercel.app/r/workflow",
+      "title": "ComfyUI: ek baar workflow, baar-baar reuse"
     }
   }
 }

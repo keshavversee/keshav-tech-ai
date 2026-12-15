@@ -1,0 +1,67 @@
+{
+  "keyword": "APP",
+  "reel_id": "app-ai-studio",
+  "date": "2026-12-17",
+  "title": "1 prompt = full-stack app (Google AI Studio Build)",
+  "subtitle": "Idea likho, live preview, GitHub, Cloud Run deploy.",
+  "tags": [
+    "google",
+    "app",
+    "nocode"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Tool",
+      "items": [
+        {
+          "name": "Google AI Studio",
+          "what": "Build mode: prompt se app",
+          "url": "https://aistudio.google.com/",
+          "price": "Free (limits ke saath)"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "Build mode kholo",
+          "text": "aistudio.google.com → Build."
+        },
+        {
+          "title": "Idea describe karo",
+          "text": "Neeche wala prompt apne idea ke saath do."
+        },
+        {
+          "title": "Preview + changes",
+          "text": "Live preview dekho, chat se changes bolo."
+        },
+        {
+          "title": "Code + GitHub",
+          "text": "Code dekho, GitHub se sync karo."
+        },
+        {
+          "title": "Deploy",
+          "text": "Ready ho to Cloud Run pe deploy ka option."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "Tested prompt",
+          "text": "Ek full-stack expense tracker app banao: login, kharcha add/edit/delete, category-wise chart, monthly summary, dark mode, mobile-friendly. Data ke liye simple backend API rakho."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Deploy/Cloud features ke liye Google Cloud account aur billing lag sakti hai; pehle free limits padh lo."
+    }
+  ],
+  "slug": "app"
+}
