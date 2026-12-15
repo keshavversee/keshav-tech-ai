@@ -1,0 +1,72 @@
+{
+  "keyword": "PHOTO",
+  "reel_id": "2026-12-22-0900-chatgpt-photo-tricks",
+  "date": "2026-12-22",
+  "title": "ChatGPT se 3 photo editing tricks",
+  "subtitle": "Background badlo, purani photo theek karo, studio headshot.",
+  "tags": [
+    "chatgpt",
+    "photo"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Tools (free)",
+      "items": [
+        {
+          "name": "ChatGPT",
+          "what": "Photo upload + prompt se edit",
+          "url": "https://chatgpt.com/",
+          "price": "Free plan (image limits ke saath)"
+        },
+        {
+          "name": "Gemini",
+          "what": "Photo edit ka doosra option",
+          "url": "https://gemini.google.com/",
+          "price": "Free plan"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "Photo upload",
+          "text": "ChatGPT mein + / attach se apni photo daalo."
+        },
+        {
+          "title": "Prompt likho",
+          "text": "Neeche wale prompts mein se ek."
+        },
+        {
+          "title": "Theek karwao",
+          "text": "\"Thoda natural rakho\", \"face same rakho\" jaise follow-up bolo."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "Background",
+          "text": "Is photo mein mera face aur pose bilkul same rakho, sirf background ko golden-hour beach sunset bana do."
+        },
+        {
+          "title": "Purani photo",
+          "text": "Is purani photo ke scratches aur daag hatao, sharp karo aur natural colours do. Chehra badalna nahi."
+        },
+        {
+          "title": "Headshot",
+          "text": "Is photo se professional LinkedIn headshot banao: studio light, plain grey background, formal look, face same."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Sirf apni ya permission wali photo edit karo. Kisi aur ki photo se fake/misleading image banana galat hai aur kai jagah illegal bhi."
+    }
+  ],
+  "slug": "photo"
+}

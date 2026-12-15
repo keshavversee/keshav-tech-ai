@@ -1,0 +1,68 @@
+{
+  "keyword": "GOOGLE",
+  "reel_id": "2026-12-22-1830-google-free-ai-tools",
+  "date": "2026-12-22",
+  "title": "Google ke 5 free AI tools",
+  "subtitle": "Gemini, NotebookLM, AI Studio, Stitch, Google Lens.",
+  "tags": [
+    "google",
+    "free"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Tools (free)",
+      "items": [
+        {
+          "name": "Gemini",
+          "what": "Chat, images, study help",
+          "url": "https://gemini.google.com/",
+          "price": "Free plan"
+        },
+        {
+          "name": "NotebookLM",
+          "what": "Notes se podcast, mind map, quiz",
+          "url": "https://notebooklm.google.com/",
+          "price": "Free"
+        },
+        {
+          "name": "Google AI Studio",
+          "what": "Prompt se app (Build mode)",
+          "url": "https://aistudio.google.com/",
+          "price": "Free (limits)"
+        },
+        {
+          "name": "Stitch",
+          "what": "Prompt se app UI design",
+          "url": "https://stitch.withgoogle.com/",
+          "price": "Free"
+        },
+        {
+          "name": "Google Lens",
+          "what": "Photo se search, text copy, translate",
+          "url": "https://lens.google/",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "Ek se shuru karo",
+          "text": "Padhai ke liye NotebookLM, coding ke liye AI Studio, design ke liye Stitch."
+        },
+        {
+          "title": "Google account",
+          "text": "Sab ek hi Google account se chalte hain."
+        },
+        {
+          "title": "Limits dekho",
+          "text": "Free plans mein daily limits hoti hain; important kaam pehle karo."
+        }
+      ]
+    }
+  ],
+  "slug": "google"
+}

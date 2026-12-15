@@ -1,0 +1,63 @@
+{
+  "keyword": "FREE",
+  "reel_id": "2026-12-23-0900-free-opensource-ai",
+  "date": "2026-12-23",
+  "title": "4 free open-source AI tools (paid ki jagah)",
+  "subtitle": "Ollama, ComfyUI, Whisper, Upscayl: GitHub pe, apne computer pe.",
+  "tags": [
+    "opensource",
+    "github",
+    "free"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Tools (free)",
+      "items": [
+        {
+          "name": "Ollama",
+          "what": "Laptop pe chat AI, offline",
+          "url": "https://github.com/ollama/ollama",
+          "price": "Free · MIT"
+        },
+        {
+          "name": "ComfyUI",
+          "what": "AI images apne computer pe",
+          "url": "https://github.com/comfyanonymous/ComfyUI",
+          "price": "Free · GPL-3.0"
+        },
+        {
+          "name": "Whisper",
+          "what": "Audio/video se text + subtitles",
+          "url": "https://github.com/openai/whisper",
+          "price": "Free · MIT"
+        },
+        {
+          "name": "Upscayl",
+          "what": "Dhundhli photo ko HD",
+          "url": "https://github.com/upscayl/upscayl",
+          "price": "Free · AGPL-3.0"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "Hardware dekho",
+          "text": "8GB RAM se shuru ho jaata hai; images/upscale ke liye GPU ho to bahut tez."
+        },
+        {
+          "title": "Ek tool chuno",
+          "text": "Jo kaam roz karte ho (chat, images, subtitles, photo) uska tool pehle."
+        },
+        {
+          "title": "Models ka license",
+          "text": "Kuch AI models commercial use allow nahi karte; download se pehle padh lo."
+        }
+      ]
+    }
+  ],
+  "slug": "free"
+}

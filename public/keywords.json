@@ -50,6 +50,14 @@
       "url": "https://keshav-tech-ai.vercel.app/r/feynman",
       "title": "Koi topic samajh nahi aa raha? Feynman technique + AI"
     },
+    "FREE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/free",
+      "title": "4 free open-source AI tools (paid ki jagah)"
+    },
+    "GOOGLE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/google",
+      "title": "Google ke 5 free AI tools"
+    },
     "INSTA": {
       "url": "https://keshav-tech-ai.vercel.app/r/insta",
       "title": "Claude ko Instagram se connect karo (Metricool, free plan)"
@@ -85,6 +93,10 @@
     "OFFLINE": {
       "url": "https://keshav-tech-ai.vercel.app/r/offline",
       "title": "Laptop pe apna AI, free aur offline (Ollama)"
+    },
+    "PHOTO": {
+      "url": "https://keshav-tech-ai.vercel.app/r/photo",
+      "title": "ChatGPT se 3 photo editing tricks"
     },
     "PODCAST": {
       "url": "https://keshav-tech-ai.vercel.app/r/podcast",
