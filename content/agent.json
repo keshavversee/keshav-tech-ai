@@ -13,6 +13,18 @@
   ],
   "sections": [
     {
+      "type": "links",
+      "title": "Poora setup GitHub pe (free)",
+      "items": [
+        {
+          "name": "github.com/keshavversee/claude-reel-agents",
+          "what": "6 agents, /daily-reels command, 4 reel templates, make_reel pipeline, live dashboard + Hinglish README",
+          "url": "https://github.com/keshavversee/claude-reel-agents",
+          "price": "Free · MIT"
+        }
+      ]
+    },
+    {
       "type": "note",
       "title": "Pehle ek baat samjho",
       "text": "Ye resource video mein dikhaye gaye *6-agent workflow* ka practical blueprint hai. Sirf prompt paste karne se complete automation magically ready nahi hota. Har agent ko tools, permissions, input/output format aur integrations ke saath configure karna hota hai. Instagram auto-publishing ke liye supported API access aur account permissions bhi chahiye."
