@@ -1,0 +1,51 @@
+{
+  "keyword": "FORMAT",
+  "reel_id": "ep04-viral-format",
+  "date": "2026-12-29",
+  "title": "Viral reel ka format samjho, apne topic pe naya banao",
+  "subtitle": "Copy nahi, pattern: hook, scenes, pacing, CTA — AI se 3 steps mein.",
+  "tags": [
+    "content creation",
+    "reels",
+    "ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "3 steps",
+      "items": [
+        {
+          "title": "1. Reference reel chuno",
+          "text": "Apne niche ki ek reel jo sach mein viral hui (views/shares zyada). Uska transcript ya short description copy karo."
+        },
+        {
+          "title": "2. Apna topic decide karo",
+          "text": "Ek topic jo tumhari audience ke kaam ka ho, jaise 'UPI scam' ya 'resume tips'."
+        },
+        {
+          "title": "3. AI se naya format + content",
+          "text": "Neeche ke prompts Claude / ChatGPT / Gemini mein do: pehle format nikalo, phir apne topic pe naya script."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "Prompt 1: format nikalo",
+          "text": "Is reel ka sirf FORMAT analyze karo, words nahi: hook type (pehle 2 sec), scenes ki ginti, har scene ki length, on-screen text style, retention tricks, CTA. Table mein do.\nReel: [transcript / description]"
+        },
+        {
+          "title": "Prompt 2: apne topic pe naya script",
+          "text": "Upar wala format use karke mere topic '[TOPIC]' ke liye 30 sec ka Hinglish reel script likho: strong hook (1 sec), STEP 1/2/3, har scene ka on-screen text, aur end mein comment keyword CTA. Original reel ke words ya visuals copy mat karna."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Rule: pattern lo, content khud ka banao. Doosre creator ka script, visuals ya audio copy karna copyright aur trust dono ke liye galat hai."
+    }
+  ],
+  "slug": "format"
+}
