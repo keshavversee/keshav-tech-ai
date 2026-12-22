@@ -1,0 +1,79 @@
+{
+  "keyword": "LINK",
+  "reel_id": "a1-link-check",
+  "date": "2026-12-23",
+  "title": "WhatsApp/SMS link safe hai? 3 steps se check karo",
+  "subtitle": "Click karne se pehle: copy → VirusTotal → domain padho. Red mila toh delete + report.",
+  "tags": [
+    "cybersecurity",
+    "whatsapp",
+    "scam"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "3 steps",
+      "items": [
+        {
+          "title": "1. Kholo mat, copy karo",
+          "text": "Link pe long press → Copy link. Seedha tap mat karo."
+        },
+        {
+          "title": "2. VirusTotal pe check",
+          "text": "virustotal.com → URL tab → link paste → Search. Ye 70+ security engines se check karta hai. Ek bhi red flag ho toh mat kholo."
+        },
+        {
+          "title": "3. Domain dhyan se padho",
+          "text": "amaz0n (zero), sbi-kyc-update.xyz, ajeeb .xyz/.top endings, ya bit.ly jaisa chhupa link = khatra. Asli site ka naam khud type karke kholo."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Red mila toh",
+      "items": [
+        {
+          "title": "Delete",
+          "text": "Message delete karo, kisi ko forward mat karo."
+        },
+        {
+          "title": "Report",
+          "text": "Sanchar Saathi → Chakshu pe fraud SMS/call/WhatsApp number report karo. WhatsApp mein Report/Block bhi dabao."
+        },
+        {
+          "title": "Paise gaye?",
+          "text": "Turant 1930 call karo ya cybercrime.gov.in pe complaint. Bank ko bhi call karke card/UPI block karwao."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Free tools",
+      "items": [
+        {
+          "name": "VirusTotal",
+          "what": "Link/file ko 70+ antivirus engines se scan",
+          "url": "https://www.virustotal.com/",
+          "price": "Free"
+        },
+        {
+          "name": "Sanchar Saathi (Chakshu)",
+          "what": "Fraud call/SMS/WhatsApp report",
+          "url": "https://sancharsaathi.gov.in/",
+          "price": "Free, Govt of India"
+        },
+        {
+          "name": "Cyber Crime portal",
+          "what": "Online fraud complaint · helpline 1930",
+          "url": "https://cybercrime.gov.in/",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Reel mein dikhaya link aur result sirf example hain. VirusTotal clean bole tab bhi unknown links se OTP/password mat daalo."
+    }
+  ],
+  "slug": "link"
+}
