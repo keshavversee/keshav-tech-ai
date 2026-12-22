@@ -1,0 +1,69 @@
+{
+  "keyword": "VOICE",
+  "reel_id": "voice-clone-free",
+  "date": "2026-12-23",
+  "title": "Apni awaaz AI mein clone karo: free, laptop pe (Chatterbox)",
+  "subtitle": "15 sec recording + 1 install. Reels aur YouTube ke voiceover tumhari awaaz mein.",
+  "tags": [
+    "voice",
+    "opensource",
+    "creator"
+  ],
+  "sections": [
+    {
+      "type": "tools",
+      "title": "Tool",
+      "items": [
+        {
+          "name": "Chatterbox (Resemble AI)",
+          "what": "Open-source TTS + voice conversion, MIT license",
+          "url": "https://github.com/resemble-ai/chatterbox",
+          "price": "Free, open-source"
+        },
+        {
+          "name": "Python 3.11",
+          "what": "Chatterbox chalane ke liye",
+          "url": "https://www.python.org/downloads/",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1. Recording",
+          "text": "Shaant kamre mein 10–15 sec saaf bolo (phone recorder chalega). File: ref.wav."
+        },
+        {
+          "title": "2. Install",
+          "text": "Naya folder → python -m venv venv → venv ke andar: pip install chatterbox-tts. Pehli baar model download hoga (kuch GB)."
+        },
+        {
+          "title": "3. Apni awaaz mein bulwao",
+          "text": "Kisi bhi voiceover (ya apni hi purani recording) ko VC mode se apni awaaz mein badlo: ChatterboxVC.from_pretrained('cpu') → generate(audio='input.wav', target_voice_path='ref.wav')."
+        },
+        {
+          "title": "4. GPU nahi?",
+          "text": "CPU pe bhi chalta hai, bas dheere (30 sec audio ≈ kuch minute). NVIDIA GPU ho toh 'cuda' likho, bahut tez."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste code (voice_clone.py)",
+      "items": [
+        {
+          "title": "Python",
+          "text": "import sys, torchaudio as ta\nfrom chatterbox.vc import ChatterboxVC\nm = ChatterboxVC.from_pretrained('cpu')\nwav = m.generate(audio=sys.argv[1], target_voice_path=sys.argv[2])\nta.save(sys.argv[3], wav, m.sr)\n# chalao: python voice_clone.py input.wav ref.wav output.wav"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Sirf apni awaaz ya jiski likhit permission ho. Kisi aur ki awaaz bina permission use karna fraud/impersonation hai aur kanooni jurm ho sakta hai. Source: github.com/resemble-ai/chatterbox (README, MIT license)."
+    }
+  ],
+  "slug": "voice"
+}
