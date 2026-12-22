@@ -1,0 +1,39 @@
+{
+  "keyword": "JOB",
+  "reel_id": "a03-fake-job",
+  "date": "2026-12-29",
+  "title": "Fake job offer kaise pehchano",
+  "subtitle": "Ghar baithe ₹5000/day? FAKE job ke 3 red flags 🚩",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Registration/training fee maange"
+        },
+        {
+          "title": "2.",
+          "text": "Like/review task → phir paise invest karwaye"
+        },
+        {
+          "title": "3.",
+          "text": "Interview nahi, seedha Telegram/WhatsApp offer"
+        },
+        {
+          "title": "4.",
+          "text": "Company careers page + recruiter LinkedIn check karo"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Fraud? 1930 / cybercrime.gov.in"
+    }
+  ],
+  "slug": "job"
+}

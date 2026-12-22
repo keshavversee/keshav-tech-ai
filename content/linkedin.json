@@ -1,0 +1,49 @@
+{
+  "keyword": "LINKEDIN",
+  "reel_id": "a16-linkedin-headline",
+  "date": "2026-12-29",
+  "title": "LinkedIn headline jo recruiter padhe",
+  "subtitle": "LinkedIn headline mein sirf 'Student'? Recruiter dhoondh nahi payega ❌",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1. Role",
+          "text": "Jo job chahiye wahi likho: Aspiring Web Developer / Data Analyst."
+        },
+        {
+          "title": "2. Skills",
+          "text": "Top 3 skills jo job posts mein aate hain: React · Node · SQL."
+        },
+        {
+          "title": "3. Proof",
+          "text": "Ek proof: 3 live projects / internship / certification."
+        },
+        {
+          "title": "4. Open to work",
+          "text": "Exact job titles daalo taaki recruiter search mein aao."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompt",
+      "items": [
+        {
+          "title": "Prompt",
+          "text": "Meri skills [..], projects [..]. 220 characters mein 5 LinkedIn headline options do: role + top skills + 1 proof, recruiter search keywords ke saath."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Formula: Role + Skills + Proof · Before: Student at XYZ College · After: Aspiring Web Developer | React · Node · SQL | 3 live projects ✅"
+    }
+  ],
+  "slug": "linkedin"
+}

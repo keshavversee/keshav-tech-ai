@@ -1,0 +1,35 @@
+{
+  "keyword": "BATTERY",
+  "reel_id": "a17-battery",
+  "date": "2026-12-29",
+  "title": "Phone battery health bachao",
+  "subtitle": "Phone battery health bachao 🔋",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Adaptive / Optimized charging ON"
+        },
+        {
+          "title": "2.",
+          "text": "Charging pe garam mat hone do"
+        },
+        {
+          "title": "3.",
+          "text": "20–80% daily sweet spot"
+        },
+        {
+          "title": "4.",
+          "text": "Original / certified charger"
+        }
+      ]
+    }
+  ],
+  "slug": "battery"
+}

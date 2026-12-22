@@ -1,0 +1,35 @@
+{
+  "keyword": "COPY",
+  "reel_id": "a12-photo-text",
+  "date": "2026-12-29",
+  "title": "Photo se text copy karo",
+  "subtitle": "Photo se text copy karo, type karna band 📸➡️📝",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Google Lens / Photos mein photo kholo"
+        },
+        {
+          "title": "2.",
+          "text": "Text tap → Select all → Copy"
+        },
+        {
+          "title": "3.",
+          "text": "Docs / WhatsApp mein paste"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Bonus: Lens → Copy to computer"
+    }
+  ],
+  "slug": "copy"
+}

@@ -1,0 +1,35 @@
+{
+  "keyword": "UPI",
+  "reel_id": "a01-upi-pin",
+  "date": "2026-12-29",
+  "title": "Paise lene ke liye UPI PIN? Scam!",
+  "subtitle": "Paise LENE ke liye UPI PIN kabhi nahi lagta 🚫 Ye 3 rules yaad rakho:",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "PIN sirf paise BHEJNE ke liye"
+        },
+        {
+          "title": "2.",
+          "text": "Collect request pe \"Pay\" = paise jayenge"
+        },
+        {
+          "title": "3.",
+          "text": "QR scan = payment, unknown QR kabhi nahi"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Fraud hua? Turant 1930 / cybercrime.gov.in"
+    }
+  ],
+  "slug": "upi"
+}

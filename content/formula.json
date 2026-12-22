@@ -1,0 +1,41 @@
+{
+  "keyword": "FORMULA",
+  "reel_id": "a20-excel-ai",
+  "date": "2026-12-29",
+  "title": "Excel formula AI se banao",
+  "subtitle": "Excel formula yaad nahi? AI se 10 sec mein 📊",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Columns + kya chahiye, simple Hindi mein batao"
+        },
+        {
+          "title": "2.",
+          "text": "Formula copy → pehli row mein paste"
+        },
+        {
+          "title": "3.",
+          "text": "Corner se drag down"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompt",
+      "items": [
+        {
+          "title": "Prompt",
+          "text": "Column A mein naam, B mein marks. C mein formula do: 40 se kam ho toh 'Fail', warna 'Pass'. Excel formula aur samjhao."
+        }
+      ]
+    }
+  ],
+  "slug": "formula"
+}

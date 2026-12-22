@@ -1,0 +1,45 @@
+{
+  "keyword": "QUIZ",
+  "reel_id": "a21-notes-quiz",
+  "date": "2026-12-29",
+  "title": "Notes se quiz bana ke padho",
+  "subtitle": "Padha hua bhool jaate ho? AI quiz trick 🧠",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Notes Gemini/ChatGPT mein daalo"
+        },
+        {
+          "title": "2.",
+          "text": "10 MCQ + 5 short questions banwao"
+        },
+        {
+          "title": "3.",
+          "text": "Galat topics kal phir quiz"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompt",
+      "items": [
+        {
+          "title": "Prompt",
+          "text": "In notes se 10 MCQ aur 5 short questions banao. Answers sabse end mein do, taaki main pehle khud try karun."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Active recall > re-reading"
+    }
+  ],
+  "slug": "quiz"
+}

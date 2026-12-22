@@ -1,0 +1,35 @@
+{
+  "keyword": "INSTASAFE",
+  "reel_id": "a07-insta-hack",
+  "date": "2026-12-29",
+  "title": "Instagram hack se bachao: 3 settings",
+  "subtitle": "Instagram hack hone se pehle ye 3 settings ON karo 🔐",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Two-factor authentication (authenticator app)"
+        },
+        {
+          "title": "2.",
+          "text": "Where you're logged in → anjaan device log out"
+        },
+        {
+          "title": "3.",
+          "text": "Recovery email + phone sahi rakho"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "❌ 'Copyright violation' DM link pe kabhi login mat karo"
+    }
+  ],
+  "slug": "instasafe"
+}

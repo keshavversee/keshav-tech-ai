@@ -1,0 +1,39 @@
+{
+  "keyword": "HACKED",
+  "reel_id": "a19-phone-hacked",
+  "date": "2026-12-29",
+  "title": "Phone hack hua hai? 5 signs",
+  "subtitle": "Phone hack hua hai? 5 signs 📱⚠️",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Battery / data achanak drain"
+        },
+        {
+          "title": "2.",
+          "text": "Unknown apps"
+        },
+        {
+          "title": "3.",
+          "text": "Ajeeb pop-ups"
+        },
+        {
+          "title": "4.",
+          "text": "Unknown login alerts"
+        },
+        {
+          "title": "5.",
+          "text": "Unknown app ko accessibility permission"
+        }
+      ]
+    }
+  ],
+  "slug": "hacked"
+}

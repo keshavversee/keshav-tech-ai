@@ -1,0 +1,45 @@
+{
+  "keyword": "ENGLISH",
+  "reel_id": "a15-english-speaking",
+  "date": "2026-12-29",
+  "title": "AI se English speaking practice free",
+  "subtitle": "English bolne mein darr? AI ko speaking partner banao 🗣️",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "ChatGPT / Gemini voice mode"
+        },
+        {
+          "title": "2.",
+          "text": "Prompt: 'Act as my speaking partner, correct my mistakes'"
+        },
+        {
+          "title": "3.",
+          "text": "Mock interview / GD practice"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompt",
+      "items": [
+        {
+          "title": "Prompt",
+          "text": "Act as my English speaking partner. Talk to me about daily life, keep sentences simple, and after every reply correct my mistakes politely."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Roz 10 min × 30 din"
+    }
+  ],
+  "slug": "english"
+}

@@ -1,0 +1,45 @@
+{
+  "keyword": "IMAGE",
+  "reel_id": "a18-ai-image",
+  "date": "2026-12-29",
+  "title": "Free AI image generator",
+  "subtitle": "AI images FREE mein 🎨",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Microsoft Designer / Bing Image Creator"
+        },
+        {
+          "title": "2.",
+          "text": "Prompt: subject + style + lighting + background + ratio"
+        },
+        {
+          "title": "3.",
+          "text": "Best option chuno, text Canva mein"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompt",
+      "items": [
+        {
+          "title": "Prompt",
+          "text": "A student studying at night (subject), cinematic photo (style), warm desk lamp (lighting), cozy room (background), vertical 9:16"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "❌ Real logon / brands ki fake image nahi"
+    }
+  ],
+  "slug": "image"
+}

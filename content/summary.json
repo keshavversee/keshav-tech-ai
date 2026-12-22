@@ -1,0 +1,45 @@
+{
+  "keyword": "SUMMARY",
+  "reel_id": "a08-youtube-summary",
+  "date": "2026-12-29",
+  "title": "1 ghante ki video 10 sec mein samjho",
+  "subtitle": "1 ghante ki YouTube video 10 sec mein samjho ⚡",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Video link copy karo"
+        },
+        {
+          "title": "2.",
+          "text": "Gemini mein prompt + link paste"
+        },
+        {
+          "title": "3.",
+          "text": "Sirf zaroori timestamps dekho"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompt",
+      "items": [
+        {
+          "title": "Prompt",
+          "text": "Is YouTube video ka 7 point summary do, important timestamps ke saath, aur end mein 3 exam-style sawal: [link]"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Tip: summary se samjho, notes khud banao ✍️"
+    }
+  ],
+  "slug": "summary"
+}

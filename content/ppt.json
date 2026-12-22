@@ -1,0 +1,45 @@
+{
+  "keyword": "PPT",
+  "reel_id": "a14-free-ppt",
+  "date": "2026-12-29",
+  "title": "1 minute mein presentation AI se",
+  "subtitle": "College PPT 3 ghante mein? AI se 1 minute mein draft 📊",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Gamma / Canva AI kholo"
+        },
+        {
+          "title": "2.",
+          "text": "Topic + slides count likho"
+        },
+        {
+          "title": "3.",
+          "text": "Facts verify + apni language mein edit"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompt",
+      "items": [
+        {
+          "title": "Prompt",
+          "text": "Solar energy par 8 slides, college level, har slide pe 3 points, last slide pe sources."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "AI = draft, tum = final 🧠"
+    }
+  ],
+  "slug": "ppt"
+}

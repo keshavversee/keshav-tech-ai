@@ -1,0 +1,35 @@
+{
+  "keyword": "GMAIL",
+  "reel_id": "a04-gmail-storage",
+  "date": "2026-12-29",
+  "title": "Gmail storage full? Free mein khali karo",
+  "subtitle": "Gmail storage full? Paise mat do, 2 minute mein khali karo 📩",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Search: larger:10M → bade mails delete"
+        },
+        {
+          "title": "2.",
+          "text": "Promotions + Social tab saaf"
+        },
+        {
+          "title": "3.",
+          "text": "Trash + Spam empty karo"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Bonus: one.google.com/storage pe badi files dekho"
+    }
+  ],
+  "slug": "gmail"
+}

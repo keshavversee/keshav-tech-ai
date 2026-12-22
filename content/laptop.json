@@ -1,0 +1,35 @@
+{
+  "keyword": "LAPTOP",
+  "reel_id": "a06-laptop-slow",
+  "date": "2026-12-29",
+  "title": "Laptop slow? 4 settings",
+  "subtitle": "Laptop slow? Naya mat khareedo, 4 settings badlo ⚡",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Task Manager → Startup apps disable"
+        },
+        {
+          "title": "2.",
+          "text": "Storage Sense ON"
+        },
+        {
+          "title": "3.",
+          "text": "Power mode → Best performance"
+        },
+        {
+          "title": "4.",
+          "text": "Windows update + extra tabs band"
+        }
+      ]
+    }
+  ],
+  "slug": "laptop"
+}

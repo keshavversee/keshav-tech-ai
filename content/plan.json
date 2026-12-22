@@ -1,0 +1,41 @@
+{
+  "keyword": "PLAN",
+  "reel_id": "a10-study-plan",
+  "date": "2026-12-29",
+  "title": "ChatGPT se 7 din ka study plan",
+  "subtitle": "Exam 7 din mein? ChatGPT se 1 prompt mein plan 📅",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Weak topics Day 1–3"
+        },
+        {
+          "title": "2.",
+          "text": "Roz end mein 15 min revision"
+        },
+        {
+          "title": "3.",
+          "text": "Day 7 = mock test + galtiyan theek"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompt",
+      "items": [
+        {
+          "title": "Prompt",
+          "text": "Mera exam 7 din mein hai. Syllabus: [paste]. Roz 4 ghante. Day-wise plan banao: weak topics pehle, har din end mein 15 min revision, Day 7 sirf mock test."
+        }
+      ]
+    }
+  ],
+  "slug": "plan"
+}

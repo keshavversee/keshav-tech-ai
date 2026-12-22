@@ -1,0 +1,35 @@
+{
+  "keyword": "WHATSAPP",
+  "reel_id": "a02-whatsapp-privacy",
+  "date": "2026-12-29",
+  "title": "WhatsApp ki 3 privacy settings",
+  "subtitle": "WhatsApp ki ye 3 settings abhi ON karo 🔒",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Privacy → Calls → Silence unknown callers"
+        },
+        {
+          "title": "2.",
+          "text": "Two-step verification + 6-digit PIN"
+        },
+        {
+          "title": "3.",
+          "text": "Groups → My contacts (scam groups se bacho)"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Bonus: photo + last seen → My contacts"
+    }
+  ],
+  "slug": "whatsapp"
+}

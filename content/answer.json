@@ -1,0 +1,45 @@
+{
+  "keyword": "ANSWER",
+  "reel_id": "a05-chatgpt-interview",
+  "date": "2026-12-29",
+  "title": "Tell me about yourself ka perfect answer",
+  "subtitle": "\"Tell me about yourself\" ka perfect answer 🎤",
+  "tags": [
+    "keshav tech ai"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1.",
+          "text": "Abhi kya karte ho"
+        },
+        {
+          "title": "2.",
+          "text": "Kya seekha / banaya"
+        },
+        {
+          "title": "3.",
+          "text": "Is role mein kyun"
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompt",
+      "items": [
+        {
+          "title": "Prompt",
+          "text": "Meri details: [degree, skills, 1 project]. Inse 60 second ka 'Tell me about yourself' answer banao, present-past-future format mein, simple English mein."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Formula: Present → Past → Future · ❌ Poora resume ya family details mat sunao"
+    }
+  ],
+  "slug": "answer"
+}

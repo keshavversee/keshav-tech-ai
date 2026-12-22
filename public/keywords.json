@@ -10,6 +10,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/agent",
       "title": "6 AI Agents se automated Reel Creation Setup"
     },
+    "ANSWER": {
+      "url": "https://keshav-tech-ai.vercel.app/r/answer",
+      "title": "Tell me about yourself ka perfect answer"
+    },
     "API": {
       "url": "https://keshav-tech-ai.vercel.app/r/api",
       "title": "API Anything — Website ko AI Agent ke liye API banao"
@@ -21,6 +25,10 @@
     "ASTRA": {
       "url": "https://keshav-tech-ai.vercel.app/r/astra",
       "title": "GPT-6.3 Astra: kya naya hai (11 Dec 2026)"
+    },
+    "BATTERY": {
+      "url": "https://keshav-tech-ai.vercel.app/r/battery",
+      "title": "Phone battery health bachao"
     },
     "BUDGET": {
       "url": "https://keshav-tech-ai.vercel.app/r/budget",
@@ -38,6 +46,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/context",
       "title": "Claude Code ka context jaldi bhar jaata hai? context-mode plugin"
     },
+    "COPY": {
+      "url": "https://keshav-tech-ai.vercel.app/r/copy",
+      "title": "Photo se text copy karo"
+    },
     "DEPLOY": {
       "url": "https://keshav-tech-ai.vercel.app/r/deploy",
       "title": "College project ko free live link banao (GitHub + Vercel/Netlify)"
@@ -50,6 +62,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/editor",
       "title": "Claude ko free video editor banao"
     },
+    "ENGLISH": {
+      "url": "https://keshav-tech-ai.vercel.app/r/english",
+      "title": "AI se English speaking practice free"
+    },
     "EXCEL": {
       "url": "https://keshav-tech-ai.vercel.app/r/excel",
       "title": "Excel formula yaad karna band karo: AI se likhwao"
@@ -58,21 +74,49 @@
       "url": "https://keshav-tech-ai.vercel.app/r/feynman",
       "title": "Koi topic samajh nahi aa raha? Feynman technique + AI"
     },
+    "FORMULA": {
+      "url": "https://keshav-tech-ai.vercel.app/r/formula",
+      "title": "Excel formula AI se banao"
+    },
     "FREE": {
       "url": "https://keshav-tech-ai.vercel.app/r/free",
       "title": "4 free open-source AI tools (paid ki jagah)"
+    },
+    "GMAIL": {
+      "url": "https://keshav-tech-ai.vercel.app/r/gmail",
+      "title": "Gmail storage full? Free mein khali karo"
     },
     "GOOGLE": {
       "url": "https://keshav-tech-ai.vercel.app/r/google",
       "title": "Google ke 5 free AI tools"
     },
+    "HACKED": {
+      "url": "https://keshav-tech-ai.vercel.app/r/hacked",
+      "title": "Phone hack hua hai? 5 signs"
+    },
+    "IMAGE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/image",
+      "title": "Free AI image generator"
+    },
     "INSTA": {
       "url": "https://keshav-tech-ai.vercel.app/r/insta",
       "title": "Claude ko Instagram se connect karo (Metricool, free plan)"
     },
+    "INSTASAFE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/instasafe",
+      "title": "Instagram hack se bachao: 3 settings"
+    },
     "INTERVIEW": {
       "url": "https://keshav-tech-ai.vercel.app/r/interview",
       "title": "AI se mock interview: free practice, score ke saath"
+    },
+    "JOB": {
+      "url": "https://keshav-tech-ai.vercel.app/r/job",
+      "title": "Fake job offer kaise pehchano"
+    },
+    "LAPTOP": {
+      "url": "https://keshav-tech-ai.vercel.app/r/laptop",
+      "title": "Laptop slow? 4 settings"
     },
     "LENS": {
       "url": "https://keshav-tech-ai.vercel.app/r/lens",
@@ -85,6 +129,10 @@
     "LINK": {
       "url": "https://keshav-tech-ai.vercel.app/r/link",
       "title": "WhatsApp/SMS link safe hai? 3 steps se check karo"
+    },
+    "LINKEDIN": {
+      "url": "https://keshav-tech-ai.vercel.app/r/linkedin",
+      "title": "LinkedIn headline jo recruiter padhe"
     },
     "LOCAL": {
       "url": "https://keshav-tech-ai.vercel.app/r/local",
@@ -122,9 +170,17 @@
       "url": "https://keshav-tech-ai.vercel.app/r/photo",
       "title": "ChatGPT se 3 photo editing tricks"
     },
+    "PLAN": {
+      "url": "https://keshav-tech-ai.vercel.app/r/plan",
+      "title": "ChatGPT se 7 din ka study plan"
+    },
     "PODCAST": {
       "url": "https://keshav-tech-ai.vercel.app/r/podcast",
       "title": "Notes ko Hindi podcast banao, free (NotebookLM)"
+    },
+    "PPT": {
+      "url": "https://keshav-tech-ai.vercel.app/r/ppt",
+      "title": "1 minute mein presentation AI se"
     },
     "PROMPT": {
       "url": "https://keshav-tech-ai.vercel.app/r/prompt",
@@ -133,6 +189,10 @@
     "PROMPTS": {
       "url": "https://keshav-tech-ai.vercel.app/r/prompts",
       "title": "6 prompt shortcuts jo har student ko pata hone chahiye"
+    },
+    "QUIZ": {
+      "url": "https://keshav-tech-ai.vercel.app/r/quiz",
+      "title": "Notes se quiz bana ke padho"
     },
     "REEL": {
       "url": "https://keshav-tech-ai.vercel.app/r/reel",
@@ -146,13 +206,33 @@
       "url": "https://keshav-tech-ai.vercel.app/r/setup",
       "title": "Part 2: Claude se reels banane ka setup, 5 steps"
     },
+    "SHOP": {
+      "url": "https://keshav-tech-ai.vercel.app/r/shop",
+      "title": "Fake shopping website kaise pehchano"
+    },
+    "SIM": {
+      "url": "https://keshav-tech-ai.vercel.app/r/sim",
+      "title": "SIM swap fraud: phone ka network gaya?"
+    },
     "STITCH": {
       "url": "https://keshav-tech-ai.vercel.app/r/stitch",
       "title": "Google Stitch: ek prompt se app UI design"
     },
+    "STRONG": {
+      "url": "https://keshav-tech-ai.vercel.app/r/strong",
+      "title": "Strong password jo yaad bhi rahe"
+    },
+    "SUMMARY": {
+      "url": "https://keshav-tech-ai.vercel.app/r/summary",
+      "title": "1 ghante ki video 10 sec mein samjho"
+    },
     "ULTRA": {
       "url": "https://keshav-tech-ai.vercel.app/r/ultra",
       "title": "Claude Ultra 6 mahine free: kisko milega (official)"
+    },
+    "UPI": {
+      "url": "https://keshav-tech-ai.vercel.app/r/upi",
+      "title": "Paise lene ke liye UPI PIN? Scam!"
     },
     "VOICE": {
       "url": "https://keshav-tech-ai.vercel.app/r/voice",
@@ -161,6 +241,10 @@
     "WEBSITE": {
       "url": "https://keshav-tech-ai.vercel.app/r/website",
       "title": "Claude se portfolio website, 3 aasan steps"
+    },
+    "WHATSAPP": {
+      "url": "https://keshav-tech-ai.vercel.app/r/whatsapp",
+      "title": "WhatsApp ki 3 privacy settings"
     },
     "WORKFLOW": {
       "url": "https://keshav-tech-ai.vercel.app/r/workflow",
