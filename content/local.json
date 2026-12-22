@@ -1,0 +1,55 @@
+{
+  "keyword": "LOCAL",
+  "reel_id": "ep03-strata-local-ai",
+  "date": "2026-12-26",
+  "title": "Apne laptop pe local AI chalao (Strata)",
+  "subtitle": "Bina cloud ke AI models: install → model chuno → hardware check karke run.",
+  "tags": [
+    "local ai",
+    "offline",
+    "llm"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "3 steps",
+      "items": [
+        {
+          "title": "1. Strata install",
+          "text": "Windows: winget install Niko1221.Strata (ya GitHub release se). Mac/Linux: README ke steps. Install script chalane se pehle use padh lo."
+        },
+        {
+          "title": "2. Compatible model chuno",
+          "text": "App aapki RAM/GPU ke hisaab se model suggest karta hai. Rough guide: 8 GB RAM → chhote (≈3B) models, 16 GB → 7–8B, bade models ke liye GPU."
+        },
+        {
+          "title": "3. Hardware check → Run",
+          "text": "Model download karo, run karo, aur net band karke bhi chat karo. Slow lage toh chhota model lo."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Links",
+      "items": [
+        {
+          "name": "Strata (GitHub)",
+          "what": "Local AI desktop app + terminal (strata launch)",
+          "url": "https://github.com/Niko1221/Strata",
+          "price": "Free, open-source"
+        },
+        {
+          "name": "Ollama (alternative)",
+          "what": "Local models chalane ka popular free tool",
+          "url": "https://ollama.com/",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Dhyan do: Strata naam ke ek se zyada repos hain. Sirf official README/winget package se install karo, aur koi bhi install script chalane se pehle padho. Local models cloud AI jitne smart nahi hote, par privacy aur offline ke liye best hain."
+    }
+  ],
+  "slug": "local"
+}

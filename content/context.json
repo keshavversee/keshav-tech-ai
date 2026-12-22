@@ -1,0 +1,65 @@
+{
+  "keyword": "CONTEXT",
+  "reel_id": "ep02-context-mode",
+  "date": "2026-12-25",
+  "title": "Claude Code ka context jaldi bhar jaata hai? context-mode plugin",
+  "subtitle": "Faltu tool output ko context se bahar rakho: cleaner context, better coding workflow.",
+  "tags": [
+    "claude code",
+    "plugin",
+    "context"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Problem",
+      "items": [
+        {
+          "title": "Faltu output context kha jaata hai",
+          "text": "npm logs, test output, git diff, web pages: ye sab context window bhar dete hain, aur AI zaroori code/instructions bhool sakta hai."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "3 steps",
+      "items": [
+        {
+          "title": "1. Repository kholo",
+          "text": "github.com/mksglu/context-mode → README padho (install steps wahin updated rehte hain)."
+        },
+        {
+          "title": "2. Install (Claude Code mein)",
+          "text": "/plugin marketplace add mksglu/context-mode → phir /plugin install context-mode@context-mode → Claude Code restart."
+        },
+        {
+          "title": "3. Test",
+          "text": "Koi bada command chalao (jaise test suite). Output context mein seedha nahi aata, sirf zaroori hissa aata hai."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Links",
+      "items": [
+        {
+          "name": "context-mode (GitHub)",
+          "what": "Context window optimizer for AI coding agents",
+          "url": "https://github.com/mksglu/context-mode",
+          "price": "Free to use (Elastic License 2.0)"
+        },
+        {
+          "name": "Claude Code",
+          "what": "Anthropic ka coding agent",
+          "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+          "price": "Claude plan / API"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Install command badal sakti hai: hamesha repo ka README dekho. Source: github.com/mksglu/context-mode."
+    }
+  ],
+  "slug": "context"
+}

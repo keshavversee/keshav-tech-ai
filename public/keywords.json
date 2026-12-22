@@ -34,6 +34,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/code",
       "title": "Screenshot to Code — Website UI ko HTML/Tailwind mein Convert Karo"
     },
+    "CONTEXT": {
+      "url": "https://keshav-tech-ai.vercel.app/r/context",
+      "title": "Claude Code ka context jaldi bhar jaata hai? context-mode plugin"
+    },
     "DUET": {
       "url": "https://keshav-tech-ai.vercel.app/r/duet",
       "title": "Claude Duet — Proactive AI Assistant: Email, Calendar & Workflow"
@@ -77,6 +81,10 @@
     "LINK": {
       "url": "https://keshav-tech-ai.vercel.app/r/link",
       "title": "WhatsApp/SMS link safe hai? 3 steps se check karo"
+    },
+    "LOCAL": {
+      "url": "https://keshav-tech-ai.vercel.app/r/local",
+      "title": "Apne laptop pe local AI chalao (Strata)"
     },
     "MACHINE": {
       "url": "https://keshav-tech-ai.vercel.app/r/machine",
