@@ -1,0 +1,79 @@
+{
+  "keyword": "OTP",
+  "reel_id": "ep02-otp-scam",
+  "date": "2026-12-24",
+  "title": "EP 02: OTP scam se kaise bacho",
+  "subtitle": "Scammer ki 3 tricks, 3 rules, aur fraud ho jaaye toh kya karna hai.",
+  "tags": [
+    "cybersecurity",
+    "otp",
+    "fraud"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Scammer kaise phasata hai",
+      "items": [
+        {
+          "title": "Fake identity",
+          "text": "Bank, courier, bijli board ya police bankar call/SMS/WhatsApp."
+        },
+        {
+          "title": "Fake urgency",
+          "text": "\"Account block ho jayega\", \"refund aa raha hai\", \"5 minute mein\". Darr ya laalach, taaki tum sochne ka time na lo."
+        },
+        {
+          "title": "OTP ya link",
+          "text": "OTP maangte hain, ya fake login link / screen-share app install karwate hain."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "3 rules",
+      "items": [
+        {
+          "title": "1. OTP kisi ko nahi",
+          "text": "Bank, UPI app, Amazon, koi bhi kabhi OTP, PIN ya recovery code phone pe nahi maangta."
+        },
+        {
+          "title": "2. Link nahi, official app",
+          "text": "SMS/WhatsApp ke link se login mat karo. App ya website khud type karke kholo."
+        },
+        {
+          "title": "3. 2FA strong karo",
+          "text": "Authenticator app ya passkey use karo; SMS OTP se zyada safe hai."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Fraud ho gaya? Turant",
+      "items": [
+        {
+          "name": "Helpline 1930",
+          "what": "National Cyber Crime Helpline: jitna jaldi call, paisa rukne ka chance utna zyada",
+          "url": "https://cybercrime.gov.in/",
+          "price": "Free"
+        },
+        {
+          "name": "cybercrime.gov.in",
+          "what": "Online complaint",
+          "url": "https://cybercrime.gov.in/",
+          "price": "Free"
+        },
+        {
+          "name": "Sanchar Saathi (Chakshu)",
+          "what": "Fraud call/SMS report karo",
+          "url": "https://sancharsaathi.gov.in/",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Bank ko bhi turant call karke card/UPI block karwao. Sources: RBI consumer awareness (RBI Kehta Hai), Ministry of Home Affairs I4C (1930)."
+    }
+  ],
+  "slug": "otp"
+}
