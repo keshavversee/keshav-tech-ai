@@ -26,10 +26,6 @@
       "url": "https://keshav-tech-ai.vercel.app/r/astra",
       "title": "GPT-6.3 Astra: kya naya hai (11 Dec 2026)"
     },
-    "BATTERY": {
-      "url": "https://keshav-tech-ai.vercel.app/r/battery",
-      "title": "Phone battery health bachao"
-    },
     "BUDGET": {
       "url": "https://keshav-tech-ai.vercel.app/r/budget",
       "title": "Paisa kahan ja raha hai? AI se kharcha analysis"
@@ -38,6 +34,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/claude",
       "title": "Claude AI Phone se Kaise Use Karein — 5 Practical Tricks"
     },
+    "CLAUDE56": {
+      "url": "https://keshav-tech-ai.vercel.app/r/claude56",
+      "title": "Claude Opus 5.6 / Sonnet 5.6: kya naya + 5 prompts"
+    },
     "CODE": {
       "url": "https://keshav-tech-ai.vercel.app/r/code",
       "title": "Screenshot to Code — Website UI ko HTML/Tailwind mein Convert Karo"
@@ -45,10 +45,6 @@
     "CONTEXT": {
       "url": "https://keshav-tech-ai.vercel.app/r/context",
       "title": "Claude Code ka context jaldi bhar jaata hai? context-mode plugin"
-    },
-    "COPY": {
-      "url": "https://keshav-tech-ai.vercel.app/r/copy",
-      "title": "Photo se text copy karo"
     },
     "DEPLOY": {
       "url": "https://keshav-tech-ai.vercel.app/r/deploy",
@@ -82,6 +78,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/free",
       "title": "4 free open-source AI tools (paid ki jagah)"
     },
+    "GEMINI": {
+      "url": "https://keshav-tech-ai.vercel.app/r/gemini",
+      "title": "Gemini Live: background mein multi-step kaam"
+    },
     "GMAIL": {
       "url": "https://keshav-tech-ai.vercel.app/r/gmail",
       "title": "Gmail storage full? Free mein khali karo"
@@ -93,10 +93,6 @@
     "HACKED": {
       "url": "https://keshav-tech-ai.vercel.app/r/hacked",
       "title": "Phone hack hua hai? 5 signs"
-    },
-    "IMAGE": {
-      "url": "https://keshav-tech-ai.vercel.app/r/image",
-      "title": "Free AI image generator"
     },
     "INSTA": {
       "url": "https://keshav-tech-ai.vercel.app/r/insta",
@@ -133,6 +129,10 @@
     "LINKEDIN": {
       "url": "https://keshav-tech-ai.vercel.app/r/linkedin",
       "title": "LinkedIn headline jo recruiter padhe"
+    },
+    "LIVE": {
+      "url": "https://keshav-tech-ai.vercel.app/r/live",
+      "title": "ChatGPT live video + screen share (GPT-Live-1.2)"
     },
     "LOCAL": {
       "url": "https://keshav-tech-ai.vercel.app/r/local",
@@ -178,6 +178,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/podcast",
       "title": "Notes ko Hindi podcast banao, free (NotebookLM)"
     },
+    "PORTFOLIO": {
+      "url": "https://keshav-tech-ai.vercel.app/r/portfolio",
+      "title": "Meri jaisi portfolio website banao (copy-paste prompt)"
+    },
     "PPT": {
       "url": "https://keshav-tech-ai.vercel.app/r/ppt",
       "title": "1 minute mein presentation AI se"
@@ -217,10 +221,6 @@
     "STITCH": {
       "url": "https://keshav-tech-ai.vercel.app/r/stitch",
       "title": "Google Stitch: ek prompt se app UI design"
-    },
-    "STRONG": {
-      "url": "https://keshav-tech-ai.vercel.app/r/strong",
-      "title": "Strong password jo yaad bhi rahe"
     },
     "SUMMARY": {
       "url": "https://keshav-tech-ai.vercel.app/r/summary",

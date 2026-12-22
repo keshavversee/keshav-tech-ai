@@ -1,0 +1,70 @@
+{
+  "keyword": "CLAUDE56",
+  "reel_id": "n1-claude56",
+  "date": "2026-12-29",
+  "title": "Claude Opus 5.6 / Sonnet 5.6: kya naya + 5 prompts",
+  "subtitle": "21 Dec 2026 · Sonnet 5.6 claude.ai free plan ka default model.",
+  "tags": [
+    "claude",
+    "ai news"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Kya naya",
+      "items": [
+        {
+          "title": "Launch",
+          "text": "Anthropic ne 21 Dec 2026 ko Claude Opus 5.6 aur Sonnet 5.6 release kiye."
+        },
+        {
+          "title": "Free users",
+          "text": "Sonnet 5.6 ab claude.ai Free plan ka default model hai."
+        },
+        {
+          "title": "Context",
+          "text": "Dono models: 1M token context window."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "5 kaam ke prompts",
+      "items": [
+        {
+          "title": "Notes",
+          "text": "Is PDF ka chapter-wise summary do, har chapter ke 5 exam questions ke saath."
+        },
+        {
+          "title": "Resume",
+          "text": "Mera resume ATS-friendly banao aur 3 weak points batao."
+        },
+        {
+          "title": "Code",
+          "text": "Is code ka bug dhoondho aur simple Hinglish mein samjhao."
+        },
+        {
+          "title": "Plan",
+          "text": "Mera 30-din ka skill plan banao: [skill], roz 1 ghanta."
+        },
+        {
+          "title": "Email",
+          "text": "Is situation ke liye professional email likho: [situation]."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Source",
+      "items": [
+        {
+          "name": "Anthropic announcement",
+          "what": "Introducing Claude Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "price": "Official"
+        }
+      ]
+    }
+  ],
+  "slug": "claude56"
+}

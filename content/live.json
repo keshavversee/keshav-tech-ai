@@ -1,0 +1,36 @@
+{
+  "keyword": "LIVE",
+  "reel_id": "n2-chatgpt-live",
+  "date": "2026-12-29",
+  "title": "ChatGPT live video + screen share (GPT-Live-1.2)",
+  "subtitle": "18 Dec 2026 · voice mode mein ChatGPT dekh bhi sakta hai.",
+  "tags": [
+    "chatgpt",
+    "ai news"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1. Voice mode",
+          "text": "ChatGPT app (Android/iOS) mein voice conversation shuru karo."
+        },
+        {
+          "title": "2. Video",
+          "text": "Video icon dabao aur camera se cheez dikhao."
+        },
+        {
+          "title": "3. Share screen",
+          "text": "+ menu → Share screen, phir apni screen ke baare mein poochho."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Plans: Plus/Pro (aur OpenAI ke announcement ke mutabik Business/Enterprise) mein GPT-Live-1.2 + video. Free/Go users ko GPT-Live-1.2 Quip voice model milta hai. Source: openai.com/index/introducing-gpt-live-1-2/"
+    }
+  ],
+  "slug": "live"
+}

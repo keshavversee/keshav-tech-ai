@@ -1,0 +1,65 @@
+{
+  "keyword": "PORTFOLIO",
+  "reel_id": "p1-portfolio",
+  "date": "2026-12-29",
+  "title": "Meri jaisi portfolio website banao (copy-paste prompt)",
+  "subtitle": "Reference: keshavbansal.in · Claude / ChatGPT / Gemini mein ye prompt do, apni details bharo, free deploy karo.",
+  "tags": [
+    "portfolio",
+    "website",
+    "students"
+  ],
+  "sections": [
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompt",
+      "items": [
+        {
+          "title": "Portfolio prompt",
+          "text": "Ek single-file portfolio website banao (index.html, HTML + CSS + thoda JS, koi framework nahi), mobile-first aur fully responsive.\n\nDesign:\n- Dark background (#0B0F19) par halka grid pattern, white text, ek blue accent (#3B82F6).\n- Hero: chhota label \"[ FULL STACK DEVELOPER · <CITY> ]\", bahut bada naam 2 lines mein (last mein blue dot), uske neeche ek line: \"I build websites that\" + italic serif blue text \"<result>\".\n- Hero mein meri photo (photo.jpg) rounded card mein, side mein skill chips (jaise PHP, React, Next.js) aur ek stat \"18+ projects built\".\n- Ek infinite scrolling marquee strip: meri services (Websites ✦ Online stores ✦ Admin panels …).\n- About section: 2–3 short paragraphs + 4 stats cards (projects, years, etc).\n- \"Selected work\" section: filter tabs (All / Products / Websites) + project cards (number, naam, 1-line description, tech tags, live link).\n- Contact section: email, WhatsApp button, LinkedIn/GitHub links, \"Plan your project\" button.\n- Smooth scroll, sections fade-up on scroll (IntersectionObserver), hover effects, fast loading, SEO title/meta tags.\n\nMeri details:\nNaam: <NAAM>\nCity: <CITY>\nRole: <ROLE>\nSkills: <SKILLS>\nProjects: <PROJECT 1: naam, 1 line, link> ; <PROJECT 2 …>\nAbout: <2-3 lines>\nContact: <email, WhatsApp, LinkedIn, GitHub>\n\nPura code ek hi file mein do, comments ke saath, taaki main Vercel/Netlify pe seedha deploy kar sakoon."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Steps",
+      "items": [
+        {
+          "title": "1. Prompt copy karo",
+          "text": "Upar wala prompt Claude / ChatGPT / Gemini mein paste karo, <...> wali jagah apni details bharo."
+        },
+        {
+          "title": "2. Preview",
+          "text": "Jo index.html mile use save karke browser mein kholo. Kuch badalna ho toh bolo: 'hero ka color green karo' wagairah."
+        },
+        {
+          "title": "3. Free deploy",
+          "text": "GitHub pe upload → Vercel pe Import → Deploy. Poore steps: keshav-tech-ai.vercel.app/r/deploy"
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Links",
+      "items": [
+        {
+          "name": "Reference portfolio",
+          "what": "Keshav Bansal ki live portfolio",
+          "url": "https://keshavbansal.in/",
+          "price": "Live"
+        },
+        {
+          "name": "Vercel",
+          "what": "Free hosting",
+          "url": "https://vercel.com/",
+          "price": "Free"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Design idea lo, par apna content aur photo daalo. Kisi aur ka naam/kaam copy mat karo."
+    }
+  ],
+  "slug": "portfolio"
+}

@@ -1,0 +1,58 @@
+{
+  "keyword": "GEMINI",
+  "reel_id": "n3-gemini-live",
+  "date": "2026-12-29",
+  "title": "Gemini Live: background mein multi-step kaam",
+  "subtitle": "Phone lock hone ke baad bhi tasks chalte hain · free · Android + iOS.",
+  "tags": [
+    "gemini",
+    "ai news"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "Kya naya",
+      "items": [
+        {
+          "title": "Personal agent",
+          "text": "Gemini Live ab kai apps mein multi-step tasks ek saath karta hai."
+        },
+        {
+          "title": "Background",
+          "text": "Call band ya phone lock ke baad bhi task chalta hai; progress activity panel mein."
+        },
+        {
+          "title": "Permission",
+          "text": "Email bhejne, shared doc edit ya calendar invite badalne se pehle permission maangta hai."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Try karo",
+      "items": [
+        {
+          "title": "Plan",
+          "text": "Kal ke liye mera din plan karo: 9 baje class, 2 baje gym, aur calendar mein add karo."
+        },
+        {
+          "title": "Email",
+          "text": "Meri last 5 college emails ka summary do aur zaroori reply draft karo."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Source",
+      "items": [
+        {
+          "name": "Google blog",
+          "what": "Gemini Live becomes a proactive personal agent",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+          "price": "Official"
+        }
+      ]
+    }
+  ],
+  "slug": "gemini"
+}
