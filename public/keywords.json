@@ -38,6 +38,10 @@
       "url": "https://keshav-tech-ai.vercel.app/r/context",
       "title": "Claude Code ka context jaldi bhar jaata hai? context-mode plugin"
     },
+    "DEPLOY": {
+      "url": "https://keshav-tech-ai.vercel.app/r/deploy",
+      "title": "College project ko free live link banao (GitHub + Vercel/Netlify)"
+    },
     "DUET": {
       "url": "https://keshav-tech-ai.vercel.app/r/duet",
       "title": "Claude Duet — Proactive AI Assistant: Email, Calendar & Workflow"

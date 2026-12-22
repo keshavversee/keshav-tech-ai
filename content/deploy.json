@@ -1,0 +1,62 @@
+{
+  "keyword": "DEPLOY",
+  "reel_id": "ep06-college-project-live",
+  "date": "2026-12-28",
+  "title": "College project ko free live link banao (GitHub + Vercel/Netlify)",
+  "subtitle": "Teacher aur recruiter ko ek link bhejo: 3 steps, free.",
+  "tags": [
+    "github",
+    "vercel",
+    "netlify",
+    "students"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "3 steps",
+      "items": [
+        {
+          "title": "1. GitHub repo + upload",
+          "text": "github.com → New repository → naam do (Public) → 'uploading an existing file' → project files drag karo → Commit."
+        },
+        {
+          "title": "2. Import from GitHub",
+          "text": "vercel.com (ya netlify.com) → GitHub se login → Add New Project / Import → apna repo chuno."
+        },
+        {
+          "title": "3. Deploy",
+          "text": "Deploy dabao. 1–2 minute mein link milta hai, jaise my-project.vercel.app. Code update karke GitHub pe push karo, site khud update hogi."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Free tools",
+      "items": [
+        {
+          "name": "GitHub",
+          "what": "Code store + version history",
+          "url": "https://github.com/",
+          "price": "Free"
+        },
+        {
+          "name": "Vercel",
+          "what": "HTML/React/Next.js sites free deploy",
+          "url": "https://vercel.com/",
+          "price": "Free (Hobby)"
+        },
+        {
+          "name": "Netlify",
+          "what": "Static sites free deploy, Netlify Drop bhi",
+          "url": "https://www.netlify.com/",
+          "price": "Free plan"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "PHP/MySQL wale projects Vercel/Netlify pe seedha nahi chalte (ye static/Node ke liye hain); unke liye PHP hosting chahiye. HTML/CSS/JS, React, Next.js projects ke liye ye best hai."
+    }
+  ],
+  "slug": "deploy"
+}
