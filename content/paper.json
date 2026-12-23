@@ -1,0 +1,73 @@
+{
+  "keyword": "PAPER",
+  "reel_id": "01-paper",
+  "date": "2026-12-24",
+  "title": "Purane papers se repeat topics nikaalo",
+  "subtitle": "7-8 saal ke papers + 1 master prompt = topic table aur naya practice paper.",
+  "tags": [
+    "exam",
+    "students",
+    "prompts"
+  ],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "3 aasan steps",
+      "items": [
+        {
+          "title": "Papers jama karo",
+          "text": "Apne board, university ya exam ki official website se pichhle 7-8 saal ke papers download karo."
+        },
+        {
+          "title": "Upload karo",
+          "text": "Ho sake to ek subject ke saare papers ek PDF mein jod lo, kyunki free plan mein file upload ki limit hoti hai."
+        },
+        {
+          "title": "Master prompt bhejo",
+          "text": "Neeche wala prompt copy karke papers ke saath bhej do."
+        }
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {
+          "title": "1. Master prompt",
+          "text": "Maine apne exam ke pichhle 7-8 saal ke question papers upload kiye hain.\n1. Har paper poora padho. Jo page saaf na dikhe, uska naam batao, andaza mat lagao.\n2. Table banao: Topic | kis-kis saal aaya | kitni baar | kul marks | question number.\n3. Sabse zyada repeat hone wale topics upar rakho.\n4. Topics ko High, Medium aur Low priority mein baanto, wajah ke saath.\n5. High priority topics se usi pattern ka naya practice paper banao. Answers alag se do.\nSirf uploaded papers ka data use karo. Ye guarantee nahi, sirf pattern hai."
+        },
+        {
+          "title": "2. Check karwao",
+          "text": "Is table ke top 5 topics ke liye har saal ka question number aur question ki pehli line likho, taaki main asli paper se match kar sakun. Jo na mile, saaf bolo ki nahi mila."
+        },
+        {
+          "title": "3. Test lo",
+          "text": "Ab High priority topics se mera test lo. Ek-ek question poocho, mere jawab ka wait karo, phir galti samjhao."
+        }
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Kahan karein",
+      "items": [
+        {
+          "name": "ChatGPT",
+          "what": "PDF ya photo attach karo",
+          "url": "https://chatgpt.com/",
+          "price": "Free plan, limits ke saath"
+        },
+        {
+          "name": "Gemini",
+          "what": "PDF ya photo upload karo",
+          "url": "https://gemini.google.com/",
+          "price": "Free plan, limits ke saath"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Ye *guarantee nahi* hai ki yahi topics aayenge, sirf purana pattern hai. Poora syllabus padho aur AI ki table ko asli papers se ek baar match karo."
+    }
+  ],
+  "slug": "paper"
+}
