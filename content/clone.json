@@ -1,0 +1,50 @@
+{
+  "keyword": "CLONE",
+  "date": "2026-12-25",
+  "title": "Apna AI Clone banao",
+  "subtitle": "Photos se poori reel tak: steps aur copy-paste prompts",
+  "tags": ["aiclone", "reels", "aivideo", "creator"],
+  "sections": [
+    {
+      "type": "steps",
+      "title": "7 steps mein apna AI Clone",
+      "items": [
+        {"title": "1. Photos chuno", "text": "Apni 4-6 saaf photos lo.\nSaamne se, thoda left, thoda right.\nAchhi light, bina sunglasses aur group ke."},
+        {"title": "2. Master photo banao", "text": "ChatGPT ya Gemini mein photos upload karo.\nPrompt 1 aur 2 chalao.\nYahi do photos har clip mein use hongi."},
+        {"title": "3. Galti abhi pakdo", "text": "Aankhein, ungliyan aur chashma zoom karke dekho.\nKuch galat ho to Prompt 3 chalao."},
+        {"title": "4. Script todo", "text": "Prompt 4 se script likho.\n8 second ki clip mein 15-18 shabd rakho."},
+        {"title": "5. Clips banao", "text": "Google Flow mein master photo se video banao.\nHar clip mein same photo aur same prompt.\nBas line badlo."},
+        {"title": "6. Saaf edit karo", "text": "Saari clips Claude Code ko do.\nPrompt 6 se pause aur background hatao."},
+        {"title": "7. Text aur cards lagao", "text": "Prompt 7 se HyperFrames mein reel banao.\nPehle still frames dekho, phir final render."}
+      ]
+    },
+    {
+      "type": "prompts",
+      "title": "Copy-paste prompts",
+      "items": [
+        {"title": "1. Master photo", "text": "The attached photos are all of me. Use them as the only reference for my identity.\nCreate one photorealistic vertical 9:16 studio portrait of me, seated on a dark wooden stool, full body visible from head to shoes.\nOutfit: black blazer, black t-shirt, black trousers, dark shoes.\nBackground: seamless light grey, evenly lit, clearly separated from my hair, clothes and shoes.\nCamera: eye level, 50mm lens look, soft key light from front left.\nKeep my exact face shape, skin tone, hairline, hairstyle, facial hair and glasses. Do not beautify, slim or make me younger.\nNatural skin texture, correct hands with five fingers, no text, no logo."},
+        {"title": "2. Close-up", "text": "Using the image you just made, move only the camera closer and frame me from mid-thigh up.\nSame face, hair, glasses, outfit, pose, stool, background and light. Change nothing else.\nVertical 9:16, sharp eyes, natural skin."},
+        {"title": "3. Ek cheez theek karo", "text": "Edit only this: [KYA THEEK KARNA HAI].\nKeep every other pixel the same: face, hair, glasses, outfit, pose, hands, stool, background, light and framing."},
+        {"title": "4. Script likhwao", "text": "Write a 35 second Instagram reel script in Hinglish on: [TOPIC].\nSplit it into 5 clips. Each clip has one spoken line of 15 to 18 words.\nClip 1: a hook in the first 2 seconds that creates curiosity.\nClips 2 to 4: one clear point each, with a real example.\nClip 5: one call to action: comment [KEYWORD].\nUse simple spoken words. No fake claims or numbers.\nFor every clip, also suggest one on-screen visual."},
+        {"title": "5. Talking video (Flow)", "text": "Animate this exact person. Locked static camera, same framing, same plain background from start to end.\nHe stays seated and talks to the lens like he is telling a friend something exciting: young Indian male voice, casual Hinglish, confident, medium-fast pace.\nHe starts speaking at once and says exactly: \"YAHAN APNI LINE LIKHO\"\nAccurate lip sync, natural blinks, one or two small hand gestures, then hands return to the start position.\nFace, hair, glasses, clothes and stool stay identical. No music, no subtitles, no on-screen text."},
+        {"title": "6. Cut aur background (Claude Code)", "text": "Here are my clips in order and my script.\n1. Transcribe with word timings and tell me where the audio differs from the script.\n2. Cut every pause longer than 0.5 seconds without clipping any word.\n3. Remove the background. Keep the stool, shoes, hair edges and fingers fully solid.\n4. Export one transparent video (ProRes 4444) and the voice as a WAV.\n5. Show me sample frames on a bright colour so I can check the edges."},
+        {"title": "7. Final reel (HyperFrames)", "text": "Build a 1080x1920 HyperFrames reel using my transparent video and word timings.\nStyle: clean off-white background, one accent colour, big bold type.\nPlace me in the lower half. For each sentence, show a small line and one huge key word above me, exactly when I say it.\nAdd one simple visual card per sentence that explains the point.\nMake the first 2 seconds the strongest: large hook text and a quick zoom.\nAdd soft sound effects on key words, always quieter than my voice.\nNever cover my face. Keep text clear of Instagram buttons and caption area.\nBefore the full render, show still frames at every key word, list overlaps or cut text, and fix them."}
+      ]
+    },
+    {
+      "type": "tools",
+      "title": "Kahan karein",
+      "items": [
+        {"name": "ChatGPT", "what": "Master photo aur script", "url": "https://chatgpt.com/", "price": "Free plan, limits ke saath"},
+        {"name": "Gemini", "what": "Master photo aur script", "url": "https://gemini.google.com/", "price": "Free plan, limits ke saath"},
+        {"name": "Google Flow", "what": "Photo se bolne wali video", "url": "https://flow.google.com/", "price": "50 free credits roz"},
+        {"name": "Claude Code", "what": "Transcript, cut aur editing", "url": "https://claude.com/pricing", "price": "Paid plan ya API chahiye"},
+        {"name": "HyperFrames", "what": "Text, cards aur final reel", "url": "https://github.com/heygen-com/hyperframes", "price": "Free, open source"}
+      ]
+    },
+    {"type": "note", "text": "Flow 18+ ke liye hai.\nVeo 3.1 Lite ki 8 second clip 10 credits leti hai.\nPeak time mein free video ruk sakti hai."},
+    {"type": "note", "text": "Har clip ki awaaz thodi alag lag sakti hai.\nSame awaaz chahiye to apni awaaz record karke lagao, aur lip sync check karo."},
+    {"type": "note", "text": "Sirf apna ya permission wala face use karo.\nLogon ko batao ki video AI hai.\nPost karte waqt AI label on karo."}
+  ],
+  "slug": "clone"
+}
